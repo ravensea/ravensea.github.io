@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势周报 2026-12-01 ~ 2026-12-07 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+        <div class="post-toc">
+    <div class="tocbot-list">
+    </div>
+    <div class="tocbot-list-menu">
+        <a class="tocbot-toc-expand" onclick="expand_toc()">Expand all</a>
+        <a onclick="go_top()">Back to top</a>
+        <a onclick="go_bottom()">Go to bottom</a>
+    </div>
+</div>
+
+<script>
+    document.ready(
+        function () {
+            tocbot.init({
+                tocSelector: '.tocbot-list',
+                contentSelector: '.post-content',
+                headingSelector: 'h1, h2, h3, h4, h5',
+                collapseDepth: 1,
+                orderedList: false,
+                scrollSmooth: true,
+            })
+        }
+    )
+
+    function expand_toc() {
+        var b = document.querySelector(".tocbot-toc-expand");
+        tocbot.init({
+            tocSelector: '.tocbot-list',
+            contentSelector: '.post-content',
+            headingSelector: 'h1, h2, h3, h4, h5',
+            collapseDepth: 6,
+            orderedList: false,
+            scrollSmooth: true,
+        });
+        b.setAttribute("onclick", "collapse_toc()");
+        b.innerHTML = "Collapse all"
+    }
+
+    function collapse_toc() {
+        var b = document.querySelector(".tocbot-toc-expand");
+        tocbot.init({
+            tocSelector: '.tocbot-list',
+            contentSelector: '.post-content',
+            headingSelector: 'h1, h2, h3, h4, h5',
+            collapseDepth: 1,
+            orderedList: false,
+            scrollSmooth: true,
+        });
+        b.setAttribute("onclick", "expand_toc()");
+        b.innerHTML = "Expand all"
+    }
+
+    function go_top() {
+        window.scrollTo(0, 0);
+    }
+
+    function go_bottom() {
+        window.scrollTo(0, document.body.scrollHeight);
+    }
+
+</script>
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势周报 2026-12-01 ~ 2026-12-07</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026-12-01 ~ 2026-12-07</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>对应 GitHub Trending「This week」窗口：2026-12-01 ~ 2026-12-07。</p>
+<h2>影像与相机形态</h2>
+<h3>综合</h3>
+<ul>
+<li><a href="https://github.com/kennyfs/insta360-3dgs-reconstruction">kennyfs/insta360-3dgs-reconstruction</a> · Python · 20 star · 首次收录<br>该仓库提供一套基于 Insta360 ONE X2 全景视频（原始双鱼眼 .insv，不依赖 Insta360 SDK）的无人物 3D Gaussian Splatting 重建流程，用于生成可在浏览器中通过 three.js 与 Spark（SPZ）浏览的旧日本校舍漫游场景，目前包含丰乡小学旧校舍群与旧苅挂小学两个站点。其流程依次为帧选择、基于出厂标定生成每帧 10 视角的虚拟针孔相机组、人物掩码（YOLO11-seg 结合 CLIP 重打分与摄影者区域）、带相机组的 pycolmap/GLOMAP SfM、Colab 上的 gsplat MCMC 训练、漂浮物裁剪以及 SPZ 与查看器导出。仓库还提供方法、INSV 格式与镜头模型说明及站点进度记录，并通过隐私检查钩子避免提交机器相关与私有配置。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/OpenX6/OpenX6">OpenX6/OpenX6</a> · C · 17 star · 首次收录<br>OpenX6 是面向 Insta360 X6 的开源第三方固件模组项目，用 C 语言实现，供希望在 X6 上获得内置功能扩展的研究者使用。它主要解决在官方固件基础上构建和验证 SD 卡更新包的问题：OpenX6 Desktop 可在电脑上以官方 X6 1.2.36 为构建输入生成并校验更新包，并提供模块框架供开发者自行开发相机功能。材料还显示其支持 RAW 视频录制格式选择，包括单镜头 8K 与双镜头 12K/11K/10K 等规格；首次安装需在特定早期官方固件上进行，且安装后不应再通过官方途径刷入固件。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/jweaver60/link-studio">jweaver60/link-studio</a> · Python · 13 star · 首次收录<br>Link Studio 是一个面向 Insta360 Link 网络摄像头的非官方开源 Linux 控制应用，基于 Python 编写，采用 GTK4/libadwaita 界面，并结合 V4L2/UVC 直接控制，已在 Arch Linux 上对 Insta360 Link 2 完成硬件测试。它主要解决 Linux 用户缺少官方摄像头控制工具的问题，覆盖预览、截图与录制、云台与变焦、对焦、HDR、曝光、白平衡、AI 追踪、白板与桌面视图、本地背景虚化与替换、麦克风模式、虚拟摄像头输出、场景预设、局域网手机遥控和提词器等功能。视频、音频、AI 推理、遥控与配置默认保留在本地，厂商专有且无法安全复现的操作在兼容性文档中明确列出。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/erik-sutton95/OpenPocketCine">erik-sutton95/OpenPocketCine</a> · Swift · 465 star · 持续跟踪<br>OpenPocketCine 是一个用 Swift 开发的开源 iOS 与 Android 现场监视器应用，面向使用 DJI Osmo Pocket 系列相机的拍摄者。它把专业示波器、曝光辅助、相机与云台控制、回放以及 LUT 导出等功能集成到手机上，作为外接现场监视工具使用。项目以 Apache 2.0 许可开源，并提供 iPhone/iPad 的 TestFlight 测试与 Android 测试版渠道。<br>入选：pocket camera。来源：主题检索。</li>
+<li><a href="https://github.com/AdrianEddy/telemetry-parser">AdrianEddy/telemetry-parser</a> · Rust · 328 star · 持续跟踪<br>这是一个用 Rust 编写的遥测解析工具，用于从视频文件内嵌的实时元数据或其他来源（如 Betaflight blackbox）中提取遥测信息。它支持 GoPro、Sony、Insta360、DJI、Blackmagic RAW、RED RAW、ARRI、Betaflight blackbox、ArduPilot 日志及多种移动端传感器记录格式，并提供 Python 模块与在线演示。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/vulture-s/arkiv">vulture-s/arkiv</a> · Python · 82 star · 持续跟踪<br>arkiv 是一个本地优先的媒体资产管理器，面向个人 DIT 和小型团队，用于解决消费级 DAM 无法读取索尼 XAVC 侧车文件、FX 系列及 Insta360/GoPro Max 等 360 素材元数据的问题。它通过 FFmpeg、ChromaDB 和本地 LLM 为素材生成转录、视觉标签、氛围、能量与剪辑位置等 AI 元数据，支持中、日、英多语言语义搜索，并提供 Resolve 插件、EDL/FCPXML 导出及 API/MCP 接口。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/jamakr4/MG4-360-Camera-App">jamakr4/MG4-360-Camera-App</a> · Java · 67 star · 持续跟踪<br>这是一个面向 MG4 EV（AAOS 9、2026 年改款前车型）的社区相机改装应用，用 Java 开发，旨在释放车辆内置 360° 摄像头的潜力。它提供实时鸟瞰与交互式 3D 环视、专用车轮与侧视图、后部 PDC 叠加、可选车身颜色，以及特斯拉式转向灯摄像头叠加、面向信息娱乐屏和仪表盘的数字后视镜和原生四摄像头行车记录与事件捕获。<br>入选：360°。来源：主题检索。</li>
+<li><a href="https://github.com/erik-sutton95/OpenInstaCine">erik-sutton95/OpenInstaCine</a> · Swift · 17 star · 持续跟踪<br>OpenInstaCine 是一个用 Swift 开发的开源 iOS 与 Android 现场监视器应用，专为 Insta360 Luna Ultra 相机设计，提供专业示波器、曝光辅助、相机与云台控制以及手机端回放功能。它面向需要移动端监看与控制的研究者和拍摄者，支持 720p HEVC 25 fps 实时画面、I-Log 与 Dolby Vision 以及最高 15 倍数码变焦，但相机控制为逆向实现，可能不完整，目前仅支持该机型。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/dstrat28/action-multicam-remote">dstrat28/action-multicam-remote</a> · Swift · 16 star · 持续跟踪<br>Multicam 是一个用 Swift 编写的 iOS 应用，可通过蓝牙从 iPhone 或 iPad 控制多台 GoPro、DJI 和 Insta360 运动相机，并支持 Apple Watch、CarPlay 及锁屏实时活动进行录制控制。它面向需要多机位同步拍摄的研究者与创作者，可统一或单独启停相机、拍照、切换模式、选用 GoPro 预设，并在支持时查看录制、电量与存储状态，还可为 GoPro 和 DJI Action 4/5/6 添加高光标记、向兼容 DJI 相机发送 iPhone GPS 遥测。需注意 Insta360 支持为实验性且未经硬件验证，部分机型无法唤醒，手机 GPS 写入要求应用保持前台连接，且不提供实时预览与媒体浏览。<br>入选：action camera、insta360。来源：主题检索。</li>
+<li><a href="https://github.com/MapMindAI/EasyGaussianSplatting">MapMindAI/EasyGaussianSplatting</a> · Python · 16 star · 持续跟踪<br>EasyGaussianSplatting 是一个端到端流水线，用于把 Insta360 和 DJI 的 360° 全景素材转换为 Gaussian Splatting 重建结果。它把每帧全景重投影为针孔立方体面组成的 rig，用 SuperPoint、LightGlue 和经 EasyTensorRT 以 gRPC 提供的 SALAD 做特征提取与匹配，再通过全局 SfM 求解，并支持重力水平校正与基于 GPS 的可选对齐。流水线还包含人物与天空掩码、可选深度估计、gsplat 训练、TSDF 网格和查看器，并可通过一条命令驱动容器完成拼接、重建、掩码与训练，且能跳过磁盘上已有的阶段以支持中断续跑。<br>入选：insta360。来源：主题检索。</li>
+<li><a href="https://github.com/arsfabula/Insta360-Remote-CIQ">arsfabula/Insta360-Remote-CIQ</a> · Monkey C · 15 star · 持续跟踪<br>这是一个面向 Garmin 设备的 Connect IQ 小部件，用于通过蓝牙远程控制 Insta360 One R 模块化相机，主要代码位于 BLE Barrel 库，OneR Remote 与 OneR remote DF 目录分别提供小部件和数据字段的界面代码。它可自动扫描并连接相机，支持选择拍摄模式、开关 GPS 遥测、启停录制，并在停止时提供 Stop、Highlight 和 Track 选项；开启 GPS 遥测后可通过官方应用或 Studio 叠加 GPS 数据。该小部件在 360 模组上开发和测试，作者称可能兼容 One RS、One X、One X2、X3，但不兼容 GO、GO2、GO3、Ace 与 Ace pro，且仅支持具备 BLE 和 CIQ V3.1 及以上的 Garmin 设备。<br>入选：360 camera、insta360。来源：主题检索。</li>
+</ul>
+<h3>电子</h3>
+<ul>
+<li><a href="https://github.com/Berkwe/Open-Vcam">Berkwe/Open-Vcam</a> · Kotlin · 2 star · 首次收录<br>Open-Vcam 是一个用 Kotlin 与 Jetpack Compose 从零实现的开源 Android 虚拟摄像头模块，面向 LSPosed / Vector 环境，可将本地图片或 MP4 作为摄像头画面提供给作用域内的兼容应用，适用于测试夹具、界面演示和受控二维码扫描测试。它提供 Studio 取景调整、MP4 播放控制、本地媒体库与播放列表、悬浮控制器，并覆盖 Camera2、CameraX 和旧版 Camera1 路径及部分 ImageAnalysis 客户端的 YUV 输出，兼容性因应用、设备和编解码器而异。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/BE-PH-5/zb-camera-module">BE-PH-5/zb-camera-module</a> · C · 1 star · 首次收录<br>该仓库是 ZotBins 摄像头模块的固件项目，用 C 语言编写，基于 ZotbinsCore2 代码库，可在 QEMU 模拟的 ESP32-S3 上运行固件，并配有模拟摄像头、模拟服务器和模拟无线通信，每次推送都会执行测试。它主要解决摄像头模块在无真实硬件条件下进行功能验证与联调的问题，面向需要测试 ESP-NOW 通信、拍照上传与分类结果回传流程的研究者。模块通过 ESP-NOW 与主控制器通信、经 Wi-Fi 向服务器发送照片，代码按 board、cam_source、classifier、zb_link 等组件拆分，并支持与主控制器固件双板联测及链路协议版本校验。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/751K/cis-readout-repro">751K/cis-readout-repro</a> · 未知语言 · 0 star · 首次收录<br>该仓库收集相机 CMOS 图像传感器读出电路的晶体管级复现，每个复现基于已发表论文，覆盖从像素与列线到模数转换器的完整读出链，并对照原论文报告的指标进行验证。每个子目录对应一款传感器，包含晶体管级原理图、器件参数表和主要性能结果，面向需要复现或对照 CIS 读出架构的研究者。已完成的 A1（IMX610）采用列并行 kT/C 消除采样保持加二阶连续时间 ΔΣ ADC，A9 III 与 A7 V 的复现仍在进行中。<br>入选：cmos image、image sensor。来源：主题检索。</li>
+<li><a href="https://github.com/xkzl0911-hash/circuit-design-portfolio">xkzl0911-hash/circuit-design-portfolio</a> · Python · 0 star · 首次收录<br>这是一个用 Python 组织的电路设计作品集仓库，汇集数字、模拟、存储器与 CMOS 图像传感器等方向的课程设计报告。内容涵盖 FSM 与 CMOS 逻辑对比、单级/多级/差分放大器与两级运放、6T/7T SRAM 和 1K DRAM 架构、4×4/8×8 CIS 及 ADC/PMIC/PLL 等模块，并包含基于 Optuna 与 LTspice 的两级运放尺寸与补偿优化代码，以及 8T SRAM 存内计算与片上学习的进行中项目。<br>入选：cmos image、image sensor。来源：主题检索。</li>
+<li><a href="https://github.com/openmv/openmv">openmv/openmv</a> · C · 2906 star · 持续跟踪<br>OpenMV 是开源机器视觉项目，提供可用 Python3 编程的摄像头模块，面向初学者和研究者降低机器视觉与嵌入式 AI 的开发门槛。其固件包含丰富的图像处理库，支持图像滤波、特征检测、颜色追踪、二维码与条形码解码、AprilTag 识别以及 GIF/MJPEG 录制与流传输，并支持 TensorFlow、ST Edge AI 及基于 ARM Ethos-U55 和 ST Neural-ART 的 NPU 加速。最新一代包括基于 STM32N6 的 OpenMV-N6 和基于 Alif Ensemble E3 的超低功耗 OpenMV-AE3，后者可在 0.25 W 功耗下以 30 FPS 运行 YOLO 模型。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/christianrauch/camera_ros">christianrauch/camera_ros</a> · C++ · 174 star · 持续跟踪<br>这是一个基于 C++ 的 ROS 2 节点，通过 libcamera 为多种相机提供支持，包括 V4L2 设备和树莓派相机模块。它主要面向需要在 ROS 2 环境中接入 libcamera 兼容相机的开发者与研究者，解决相机接入与驱动适配问题。该节点依赖 libcamera 0.1 或更高版本，可通过 ROS 二进制包安装，也支持从源码构建，并可与 libcamera 在 colcon 工作区中一起编译。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/amd/mini-isp">amd/mini-isp</a> · SystemVerilog · 158 star · 持续跟踪<br>Mini-ISP 是面向 AMD FPGA、完全用 Verilog RTL 在可编程逻辑中实现的小型开源图像信号处理器，用于把相机传感器 RAW 数据转换为可供显示、后续处理或存储的图像，为缺少硬化 ISP 的 FPGA 与 SoC 提供 ISP 方案。其设计目标是在占用尽量少 PL 资源的前提下实现高吞吐、低延迟，并保证输出结果正确、图像质量对多数应用可接受。<br>入选：image signal processor、isp。来源：主题检索。</li>
+<li><a href="https://github.com/Lanxin-MRDVS/CameraSDK">Lanxin-MRDVS/CameraSDK</a> · C · 25 star · 持续跟踪<br>CameraSDK 是面向迈尔微视（MRDVS）3D 工业相机及相机模组的开发套件，提供运行时库、C/C++ 头文件、Python 包、C# 封装示例以及 ROS/ROS 2 工作空间，支持 Windows 与 Linux 平台。它主要解决将 MRDVS 视觉硬件集成到工业视觉与机器人系统时的设备发现与打开、数据流启停、RGB/深度/幅值/点云/激光点/IMU 等数据读取、相机参数配置以及 ROS/ROS 2 节点发布等问题。套件还包含单相机、多相机、回调采集、托盘定位、避障、视觉定位等示例流程，便于研究者快速接入与验证。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/viam-modules/viam-camera-oak">viam-modules/viam-camera-oak</a> · Python · 5 star · 持续跟踪<br>这是一个面向 Luxonis OAK 系列相机的 Viam Python 模块，通过 oak-d 和 oak-ffc-3p 两个组件模型实现相机 API，可获取彩色帧、立体深度帧与点云数据；同时以 yolo-detection-network 视觉服务模型在相机 VPU 上部署 YOLO 检测网络。模块可执行文件目前仅支持 linux/arm64、linux/amd64 和 darwin/arm64 架构。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/kodediy/kode-camera-sdk">kodediy/kode-camera-sdk</a> · C · 5 star · 持续跟踪<br>这是面向 Kode Dot 摄像头模块（KDCMR001，搭载 OmniVision OV5640）的 C 语言 SDK，供应用开发者在 kode-sdk 之上调用实时画面、最高 500 万像素照片、自动对焦和带声音的视频，无需了解引脚、传感器寄存器或模块插接方向。模块由单一活动对象 AO_Camera 统一管理，负责发现并启动摄像头、监控状态和执行自动对焦；SDK 提供阻塞式 camera.h 与非阻塞式 camera_sys.h 两层接口，可自动识别 J3 上正反插接并将画面、照片和视频转为正向。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/rushiranpise/S25CameraMod">rushiranpise/S25CameraMod</a> · Kotlin · 3 star · 持续跟踪<br>这是一个面向 Galaxy S25 Ultra 相机的 LSPosed 模块，用 Kotlin 编写，主要解决原厂相机变焦上限受限、隐藏功能不可见的问题。它可将照片与视频变焦上限提升至 100.0×–999.9×（默认 100×），按拍摄模式分别开关，并恢复带可配置高倍变焦预设的快捷栏。模块还提供对 Camera 17.0.00.43 中 243 个功能标志的浏览、搜索与覆盖，以及避免小数变焦读数崩溃的安全显示处理；需 root 与 LSPosed，属实验性修改。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/DamageZedd/Zone-Bodycam">DamageZedd/Zone-Bodycam</a> · Lua · 2 star · 持续跟踪<br>Zone-Bodycam 是一个面向《S.T.A.L.K.E.R. Anomaly / G.A.M.M.A.》的 Lua 模组，把玩家视角呈现为胸挂式警用执法记录仪镜头。它主要解决执法记录仪视角的沉浸感问题，提供鱼眼镜头、镜头外壳与暗角、CMOS 传感器风格的颗粒与运动抖动，并在着色器内叠加信息层和视线战术标记。v1.5.0 按真实 Axon Body 1–5 规格映射分辨率、视场角、码率与游戏内电池续航，并支持 NPC 面部自动马赛克、设备名称显示及可选的夜视与高清图标。<br>入选：cmos sensor。来源：主题检索。</li>
+<li><a href="https://github.com/bigboxer23/FrontDoorClarifai">bigboxer23/FrontDoorClarifai</a> · Python · 2 star · 持续跟踪<br>这是一个面向树莓派与 Pi Camera Module 的 Python 服务，用于在设备端监测画面运动并执行人员检测，替代原先 motion 守护进程加 Spring Boot 调用已停用 Clarifai 视觉 API 的旧方案。它先用低分辨率帧差法触发运动检测，再抓取全分辨率静态图，由 ONNX 格式的 YOLO11n 模型在本地打分判断是否有人，并按阈值将结果分别上传至 S3 的失败或成功目录，成功事件还会触发邮件与通知 webhook。服务通过批处理与静默窗口减少重复通知，支持配置运动掩码，并提供部署脚本与 systemd 服务集成。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/ddwty/iphone-mujoco">ddwty/iphone-mujoco</a> · Python · 1 star · 持续跟踪<br>这是基于 Python 的 MuJoCo 扩展仓库，提供可复用的 iPhone RGB-D 相机模块、腕部数据集与机器人实验，用于在 MuJoCo 场景、机器人腕部和移动平台上挂载 iPhone 相机模块。它支持选择机型、后置镜头与输出尺寸，录制可回放的 RGB-D、标定和相机位姿数据，并可通过 PyPI 的 asmagic SDK 接入真实 iPhone 视频流。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/johnbaikie/carcounter">johnbaikie/carcounter</a> · Python · 1 star · 持续跟踪<br>这是一个基于树莓派5的车辆计数仓库，利用TF-Luna激光雷达构成横跨道路的遮断光束，车辆遮挡光束即计一次数，并由Camera Module 3拍照、记录到CSV。它面向需要长期统计道路车流的研究者，提供局域网网页仪表盘查看当日计数、图表、照片、健康状态与可在线调整的参数，还包含SQLite快速查询副本、每小时维护、Pushover告警和可选UPS监控。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/ChaitanyaG26/The-Spider-Crab-and-MAST-CAM">ChaitanyaG26/The-Spider-Crab-and-MAST-CAM</a> · C++ · 1 star · 持续跟踪<br>这是一个用 C++ 实现的“毅力号”风格漫游车项目，采用带差速杆的摇臂-转向架悬挂、无 RASSOR 机构及相机模块，并以 STS-3215 舵机为建模基准。它面向希望复现或改装漫游车的研究者与制作者，提供物体检测与避障（RPi AI 相机/US-100 传感器）、遥控和基于板载 GPS 的自主行驶能力，整机无 PCB、采用免焊接方案。README 还给出完整装配、BOM、打印、树莓派设置与接线指南，并说明其潜在用途包括废墟/不稳定地形救援和野火后 BAER 评估拍摄。<br>入选：camera module。来源：主题检索。</li>
+<li><a href="https://github.com/viam-modules/orbbec">viam-modules/orbbec</a> · C++ · 0 star · 持续跟踪<br>这是一个面向 Viam 平台的 C++ 相机模块，用于接入兼容 Orbbec CPP SDK v2 的 Orbbec 相机，为研究者提供彩色与深度传感器访问，并能据此生成点云。模块支持 Astra 2 与 Gemini 335Le 等型号，通过序列号选择设备，并可配置彩色和深度传感器的分辨率与格式；已列出的平台包括 Darwin ARM64、Ubuntu 24.04、多款 NVIDIA Jetson 设备及 Windows 11。<br>入选：camera module。来源：主题检索。</li>
+</ul>
+<h3>机械</h3>
+<ul>
+<li><a href="https://github.com/SpaceMonkeyAlfa/PAL9000-Desktop-Robot">SpaceMonkeyAlfa/PAL9000-Desktop-Robot</a> · Python · 24 star · 持续跟踪<br>PAL9000 是一个用 Python 驱动的 2 自由度桌面云台机器人项目，由 Pico W 控制云台，并借助旧安卓手机作为“大脑”完成本地处理。它面向想搭建低成本桌面机器人原型的研究者与爱好者，目标是实现人脸跟踪、用眼和颈部跟随人脸、实时显示表情、语音转写，以及把任务转发给各类 API 或 AI 服务。项目以开源代码和博客教程形式提供搭建说明，当前运行依赖安卓手机（Termux）、摄像头、Mac/MacBook、Pico W 和 2 自由度云台等多设备协作。<br>入选：gimbal。来源：主题检索。</li>
+<li><a href="https://github.com/FerdiCildiz/pocket-plus">FerdiCildiz/pocket-plus</a> · 未知语言 · 22 star · 持续跟踪<br>Pocket+ 是一款免费的 macOS 应用（提供可选 Pro 升级），用于从 Mac 控制 DJI Osmo Pocket 2、3、4 和 4P，可录制、拍照、操控云台、变焦和进行人脸追踪。它主要解决 DJI Mimo 没有 Mac 版的问题，适合把 Pocket 放在 Mac 旁作为桌面摄像头使用的研究者。其能力亮点包括 USB-C 实时预览与录制（H.264/HEVC）、人脸追踪与群体追踪、直方图与网格/地平线辅助，以及 Pro 版提供的最高 4K 录制、场景保存、自动构图、竖屏视频和曝光/色彩调整。<br>入选：gimbal。来源：主题检索。</li>
+</ul>
+<h3>算法</h3>
+<ul>
+<li><a href="https://github.com/spikelab-jhu/isaac-sim-event-camera-plugin">spikelab-jhu/isaac-sim-event-camera-plugin</a> · Python · 103 star · 首次收录<br>EVIS 是面向 NVIDIA Isaac Sim 的事件相机仿真插件，用 Python 实现，为需要高频事件相机数据的研究者提供物理基础的事件流生成能力。它通过只渲染稀疏关键帧、再利用运动向量插值生成中间帧，在显著降低渲染开销的同时保持高帧率输入，并支持 HDR、多种传感器噪声模型、运动模糊、抗锯齿控制以及 PyTorch 数据加载器，便于下游任务训练。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/heudiasyc/rt_of_low_high_res_event_cameras">heudiasyc/rt_of_low_high_res_event_cameras</a> · C++ · 26 star · 首次收录<br>该仓库是论文《Real-Time Optical Flow for Vehicular Perception with Low- and High-Resolution Event Cameras》的配套 C++ 代码，面向车辆感知场景，在低分辨率与高分辨率事件相机上实时计算光流。其核心方法是通过“逆指数距离表面”将事件转换为稠密类图像表示，并基于 CUDA 与 ROS 实现优化框架，同时提供 Docker 安装方式及配套的高速高清室内事件数据集下载入口。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/DTU-PAS/spiking-patches">DTU-PAS/spiking-patches</a> · Python · 18 star · 首次收录<br>这是 IROS 2026 论文《Spiking Patches: Asynchronous, Sparse, and Efficient Tokens for Event Cameras》的官方代码仓库，面向事件相机研究，提供异步、稀疏且高效的脉冲式 token 化方法。核心实现以 Rust 编写（见 src/ 与 sp/tokenizer.py），其余代码用于复现论文实验；项目需配合 uv、Rust 与 Python（至少 3.12）安装，实验日志接入 Weights &amp; Biases。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/Vsesmak/VMC-Camera-Release">Vsesmak/VMC-Camera-Release</a> · 未知语言 · 1 star · 首次收录<br>VMC（Vseslav Makarov Camera）8.8 是面向 Android 平台的高性能软硬件协同计算摄影套件，由 LMC（Hasli）8.8 mod 经 100 轮工程迭代演化而来，主要供关注移动端计算摄影与相机管线优化的研究者使用。其核心能力包括硬件优先的逐镜头自动校准、直接寻址 DSP/NPU 及 MediaTek/Exynos 计算单元，以及单遍 TurboJPEG 3.2.1 + OpenGL ES 3.0 + ARM64 NEON 后处理，并采用双角取景器 HUD 控制界面。材料还列出 HDR++、Sabre、Shasta、SmartTone 管线，ONNX Runtime 1.29.0，以及 429 个噪声与 45 个色彩（移动端）模型目录。<br>入选：computational photography。来源：主题检索。</li>
+<li><a href="https://github.com/SensorsINI/jaer">SensorsINI/jaer</a> · Java · 208 star · 持续跟踪<br>jAER 是一个用 Java 开发的全功能跨平台（Linux、Windows、macOS）桌面应用，面向神经形态事件相机与硅耳蜗的研究与使用。它支持 inilabs、iniVation、Prophesee、NRV 等主要厂商的设备，旨在替代厂商专有软件，提供即插即用的使用体验。该应用积累了约 20 年事件传感器实践经验，并持续支持多相机长时间录制、安装包分发与缺陷修复。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/neuromorphicsystems/neuromorphic-drivers">neuromorphicsystems/neuromorphic-drivers</a> · Rust · 46 star · 持续跟踪<br>Neuromorphic Drivers 是一个用 Rust 实现、同时提供 Python 和 Rust 接口的库，用于实时与 USB 和以太网事件相机交互，兼容 Linux、macOS 和 Windows 的主要架构，目标是支持尽可能多的商用设备。它本身不包含处理算法，而是作为采集层与其他库组合构建实时处理流水线，并自行实现相机的 USB 与以太网协议，不依赖 Metavision、libcaer 或 dv-processing，从而便于跨平台支持并提供轻量的预编译 Python wheel。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/mickeykang16/Ev3DOD">mickeykang16/Ev3DOD</a> · Python · 37 star · 持续跟踪<br>Ev3DOD 是 CVPR 2025 Highlight 论文《Ev-3DOD: Pushing the Temporal Boundaries of 3D Object Detection with Event Cameras》的官方实现，基于 Python，面向使用事件相机进行 3D 目标检测的研究者。它主要解决传统帧相机在盲时区间难以检测的问题，采用两阶段训练：第一阶段不使用事件数据的常规框提议，第二阶段将事件数据与其他传感器模态融合，以支持盲时区间内的检测。仓库已发布 Ev-Waymo 与 DSEC-3DOD 数据集及训练和评估代码，其中 DSEC-3DOD 由作者手工标注。<br>入选：event camera。来源：主题检索。</li>
+<li><a href="https://github.com/valefleur/EE513_Project3">valefleur/EE513_Project3</a> · Python · 0 star · 持续跟踪<br>这是一个处于提案阶段的括弧曝光 HDR 处理流程项目，目标是对齐 RAW 帧、用加权平均合并为线性辐照图，并做全局与局部色调映射，同时量化相对单帧可恢复的动态范围档数。它面向计算摄影研究者，使用 iPhone 固定 ISO、变化快门的 DNG 括弧曝光数据，并以 Mertens 曝光融合和最佳单帧作为基线，配合动态范围与噪声评估；目前尚无 Project 3 拍摄数据，对齐将复用尚未完成的 Project 2 连拍对齐代码。<br>入选：computational photography、hdr。来源：主题检索。</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<h3>世界模型</h3>
+<ul>
+<li><a href="https://github.com/HappyFox001/CleanJepa">HappyFox001/CleanJepa</a> · Python · 442 star · 首次收录<br>CleanJepa 是一个用纯 PyTorch 实现的简洁、可读、易修改的 JEPA 与潜在世界模型代码库，面向机器学习研究者，避免框架臃肿。它覆盖 LeWM、LpWM、I-JEPA、V-JEPA、DINO-WM 等方法，每个配方以单文件呈现完整训练循环，并提供可独立复用的编码器、预测器、正则化器、规划器与评估模块，张量形状有文档说明。其亮点包括仅依赖 torch、支持 SDPA flash attention、torch.compile、混合精度、融合 AdamW 与 torchrun 多 GPU，并附带可在单张 RTX 3060 上训练的 Grid9 世界模型分级评测。<br>入选：world model、world models、jepa。来源：主题检索。</li>
+<li><a href="https://github.com/NVIDIA/cosmos">NVIDIA/cosmos</a> · 未知语言 · 12549 star · 持续跟踪<br>NVIDIA Cosmos 是一个面向物理 AI 的开放平台，提供世界模型、数据集和工具，供开发者构建面向机器人、自动驾驶和智能基础设施等场景的物理 AI 应用。其核心是 Cosmos 世界基础模型家族，强调在同一模型体系中实现感知、推理、模拟与行动，并支持物理感知生成、世界场景迁移、动作策略执行和自动驾驶仿真等能力。材料还显示其提供模型集合、技术报告、快速上手与示例手册等资源，便于研究者进一步了解和使用。<br>入选：world model、world models。来源：主题检索。</li>
+<li><a href="https://github.com/NVlabs/Sana">NVlabs/Sana</a> · Python · 9970 star · 持续跟踪<br>NVlabs/Sana 是面向图像、视频、世界建模与机器人任务的生成模型及配套全栈训练与推理引擎，包含 SANA 与 Sol 等模型系列。它主要服务于需要高效生成与训练/推理流程的研究者，提供覆盖 SANA-1.5、SANA-Sprint、SANA-Video、SANA-WM、SANA-Streaming、SANA-Robot 和 Sol-RL 等方向的模型与工具入口。材料还显示其提供文档、演示与 HuggingFace 资源，并涉及 4bit、ControlNet 及与 ComfyUI、SGLang、Cosmos-RL 等生态的对接。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/deeplethe/utopia">deeplethe/utopia</a> · Rust · 9032 star · 持续跟踪<br>Utopia 是 deeplethe 开源、以 Rust 构建的企业级世界模型（world model）项目，仓库自述为“全球首个开源企业世界模型”。材料未具体说明其解决的问题、目标用户及关键技术能力，仅能从 README 结构看到哲学、快速开始、特性与路线图等章节，以及 Apache 2.0 许可和 GHCR 容器镜像等工程配套信息。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/lightly-ai/lightly">lightly-ai/lightly</a> · Python · 3839 star · 持续跟踪<br>LightlySSL 是一个面向计算机视觉的 Python 框架，用于在图像上开展自监督学习与潜在世界模型训练，适合需要利用无标注图像学习表征或建模场景动态的研究者。它提供自监督学习与潜在世界模型相关能力，并已支持 LeJEPA 自监督学习方法及基于 LeWM 的世界模型训练与规划教程。<br>入选：world model、world models。来源：主题检索。</li>
+<li><a href="https://github.com/Tencent-Hunyuan/HY-WorldPlay">Tencent-Hunyuan/HY-WorldPlay</a> · Python · 1641 star · 持续跟踪<br>HY-WorldPlay 是腾讯混元推出的 HY-World 1.5 交互式世界建模系统框架，以 Python 实现，面向研究者提供实时延迟与几何一致性兼顾的世界模型构建方案。仓库开源了 WorldPlay-5B（基于 WAN 的轻量模型，可适配小显存 GPU）与 WorldPlay-8B（基于 HY Video）的训练代码，并包含 WorldCompass 强化学习后训练代码，同时提供量化与工程优化后的推理代码以提升推理速度。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/naver-ai/seoul-world-model">naver-ai/seoul-world-model</a> · Python · 778 star · 持续跟踪<br>Seoul World Model（SWM）是面向城市尺度视频生成研究的自回归世界模型官方代码，以真实首尔为场景基础。它通过在约44万张首尔街景图像、真实驾驶视频和合成城市数据上微调预训练视频世界模型，解决在给定坐标、相机动作和文本提示时生成真实城市场景视频的问题。其关键能力是检索增强生成：生成时从参考数据库检索附近街景图像，并以其几何与外观线索作为条件，从而渲染跨越数公里真实城市景观的忠实视频。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/NucleoidAI/Nucleoid">NucleoidAI/Nucleoid</a> · Rust · 772 star · 持续跟踪<br>Nucleoid 是一个用 Rust 实现、面向世界模型的逻辑编程语言，基于结构化对象及其关系扩展传统知识图谱，主要供需要可靠逻辑表示与推理的研究者使用。它采用最小 token 的声明式语法和声明式执行模型，使 LLM 无需手动管理控制流与状态传播，并提供可执行的逻辑图以及接近确定性的结构化推理。其 CLI 提供编辑器与聊天两种共享同一运行时的模式，支持结果以文本、JSON 或表格形式查看，聊天模式为代码与结果记录且不发起网络调用。<br>入选：world model、world models。来源：主题检索。</li>
+<li><a href="https://github.com/leggedrobotics/robotic_world_model">leggedrobotics/robotic_world_model</a> · Python · 746 star · 持续跟踪<br>该仓库是两篇论文的配套代码，面向足式机器人运动控制研究，提供基于模型的强化学习实现。它用循环世界模型学习机器人动力学，并借助 Isaac Lab 与 RSL-RL 在模型想象轨迹上以 PPO 优化策略：在线版本从机器人交互中学习世界模型并联合想象轨迹训练（MBPO-PPO），离线版本则用世界模型集成的不确定性惩罚想象奖励、仅从固定数据集优化策略（MOPO-PPO），使离线基于模型的强化学习能在真实机器人上生效。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/NVlabs/GRAIL">NVlabs/GRAIL</a> · Python · 650 star · 持续跟踪<br>GRAIL 是 NVIDIA 推出的全数字化数据生成流水线，用于合成人形机器人移动操作（loco-manipulation）数据。它组合 3D 资产、仿真就绪场景、机器人比例角色与视频基础模型先验，生成带度量尺度的 4D 人—物交互轨迹，再重定向到 Unitree G1，并训练面向抓取、全身操作、坐下和地形穿越等任务的通用策略。仅使用 GRAIL 生成的数据，所得第一人称视觉策略即可迁移到真实世界的物体抓取与爬楼梯任务。<br>入选：world model、world models。来源：主题检索。</li>
+<li><a href="https://github.com/NVIDIA/flashdreams">NVIDIA/flashdreams</a> · Python · 549 star · 持续跟踪<br>FlashDreams 是 NVIDIA 推出的高性能推理与服务库，面向交互式自回归视频模型和世界模型。它最初作为 NVIDIA OmniDreams 闭环演示的优化运行时，现已发展为面向游戏、自动驾驶、机器人及仿真虚拟环境等实时世界模型应用的通用平台。该库提供 Demo API 与 Inferencing API，分别支持演示开发和模型实现，并附带交互式驾驶、机器人出租车等示例。<br>入选：world model、world models。来源：主题检索。</li>
+<li><a href="https://github.com/mll-lab-nu/VAGEN">mll-lab-nu/VAGEN</a> · Python · 530 star · 持续跟踪<br>VAGEN 是一个面向多轮 VLM 智能体的强化学习框架（NeurIPS 2025），用于训练视觉语言模型智能体完成多轮交互任务。除任务成功率外，它还能对智能体的世界模型推理给予奖励，包括状态估计（当前状态是什么）和转移建模（接下来会发生什么），并由 LLM 评判器打分。其 harness、环境、模型、rollout 与评估相互解耦为独立模块，使这些奖励不依赖具体训练算法。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/luohongk/Embodied-AI-Daily">luohongk/Embodied-AI-Daily</a> · HTML · 520 star · 持续跟踪<br>Embodied-AI-Daily 是一个面向具身智能研究者的 arXiv 论文自动追踪仓库，按 VLN、VLA、World Model、SLAM、Gaussian Splatting、非线性优化等关键词每日抓取最新论文。README 中各分区对应一个搜索关键词（每词最多 20 篇），完整列表（每词最多 80 篇）放在 papers/ 目录，issue 区域展示最新 10 篇论文。项目还提供基于 DeepSeek API 的论文 AI 深度总结，并支持通过 Watch 获取每日邮件通知。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/datawhalechina/learn-world-model">datawhalechina/learn-world-model</a> · TypeScript · 507 star · 持续跟踪<br>这是一个面向世界模型学习者的中文课程仓库，采用 TypeScript 实现，围绕“通过动手构建来学习世界模型”组织内容，覆盖从潜在动力学直觉到可运行的仿真、规划与评估系统。课程包含六讲与六个项目，涉及世界模型定义与起源、状态估计与编码动力学（VAE、GRU、MDN-RNN、RSSM）、架构模式与规划、模型诊断评估、前沿争论以及面向机器人控制的世界动作模型，并通过训练 VAE 编码器、构建 RSSM 动力学模型、训练 Dreamer 智能体、替换 Transformer 骨干等项目帮助研究者从理论走向实践。<br>入选：world model。来源：主题检索。</li>
+<li><a href="https://github.com/Sunbeam23333/WorldDistill">Sunbeam23333/WorldDistill</a> · Python · 60 star · 持续跟踪<br>WorldDistill 是一个面向视频生成模型与世界模型的统一蒸馏与加速工具包，采用 Python 编写，核心基于 PyTorch。它把面向研究的训练与运行时层（含可执行训练循环、缓存与显存策略、CUDA 流原语、模型与配置元数据）与基于 LightX2V 的多模态推理后端结合起来，供研究者对视频及动作条件世界模型进行蒸馏和推理部署。其亮点是覆盖多种蒸馏路径（如 Step、CFG-aware、Self-Forcing、Consistency、MeanFlow、DMD 类等）并支持音视频联合蒸馏，同时提供 CPU 契约测试等验证手段。<br>入选：world model、world models。来源：主题检索。</li>
+</ul>
+<h3>视觉运控</h3>
+<ul>
+<li><a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis-Embodied-AI/genesis-world</a> · Python · 30366 star · 持续跟踪<br>Genesis World 是一个面向通用机器人学与具身智能学习的 Python 仿真平台，为物理 AI 开发提供统一的仿真接口。它把刚体、FEM、MPM、粒子等多种物理求解器整合在同一场景与状态中，并接入 Nyx 渲染器、Luisa 与 Pyrender 三条渲染路径，以及 Quadrants 跨平台编译器。平台可从单台笔记本扩展到数据中心级 GPU，便于研究者阅读、扩展并嵌入研究代码。<br>入选：embodied ai。来源：主题检索。</li>
+<li><a href="https://github.com/Unity-Technologies/ml-agents">Unity-Technologies/ml-agents</a> · C# · 19940 star · 持续跟踪<br>Unity ML-Agents Toolkit 是一个开源项目，使游戏和仿真环境可用于训练智能体。它主要面向需要构建训练环境的研究者，支持使用深度强化学习和模仿学习来训练智能体。项目以 C# 实现，并提供包文档，涵盖安装、版本兼容、功能、教程与 API 参考等内容。<br>入选：imitation learning。来源：主题检索。</li>
+<li><a href="https://github.com/starVLA/starVLA">starVLA/starVLA</a> · Python · 4014 star · 持续跟踪<br>StarVLA 是一个面向通用机器人研究的开源视觉-语言-动作（VLA）模型开发代码库，采用类似乐高的模块化设计，将模型、数据、训练器、配置和评估等功能组件按自顶向下、高内聚低耦合的原则分离，支持即插即用、快速原型开发和独立调试。它旨在为研究者提供集成与探索前沿 VLA 技术的平台，并作为 StarVLA、StarVLA-α 和 VLAct 等团队工作的官方实现。<br>入选：vision-language-action。来源：主题检索。</li>
+<li><a href="https://github.com/StanfordVL/BEHAVIOR-1K">StanfordVL/BEHAVIOR-1K</a> · Python · 1818 star · 持续跟踪<br>BEHAVIOR-1K 是一个面向具身智能研究的综合仿真基准，用于在 1000 项日常家务活动中训练和评估智能体，任务涵盖清洁、烹饪与整理等，均选自真实人类时间使用调查和偏好研究。该仓库为单体式代码库，提供训练与评估所需的全部组件，并配有支持模块化安装的安装脚本，可按需只安装所需部分。<br>入选：embodied ai。来源：主题检索。</li>
+<li><a href="https://github.com/robfiras/loco-mujoco">robfiras/loco-mujoco</a> · Python · 1512 star · 持续跟踪<br>LocoMuJoCo 是一个基于 MuJoCo 的模仿学习基准，面向全身控制研究，提供四足、人形及（肌肉）骨骼人体模型等多类环境及配套数据集，也支持自定义奖励函数用于纯强化学习。其亮点包括 MuJoCo 单环境与 MJX/MJWarp 并行环境支持、单文件 JAX 算法（SuperMimic、PPO、GAIL、AMP、DeepMimic）、JIT 编译的快速训练、动作捕捉数据重定向与机器人间重定向、基于 JAX 的轨迹比较指标、域与地形随机化，并可通过 LocoMuJoCo Real 在 AgiBot X2 Ultra 和 Unitree G1 上部署。<br>入选：imitation learning。来源：主题检索。</li>
+<li><a href="https://github.com/lagadic/visp">lagadic/visp</a> · C++ · 954 star · 持续跟踪<br>ViSP 是一个用 C++ 实现的开源视觉伺服平台，面向从事视觉伺服研究与机器人视觉应用的研究者。它主要解决视觉伺服相关算法的开发与集成问题，并提供跨平台构建支持，覆盖 Ubuntu、macOS、iOS、Windows 以及 ROS2 多个发行版，同时包含 Valgrind、Sanitizer 和代码覆盖率等质量保障流程。<br>入选：visual servoing。来源：主题检索。</li>
+<li><a href="https://github.com/haosulab/SAPIEN">haosulab/SAPIEN</a> · C++ · 883 star · 持续跟踪<br>SAPIEN 是一个面向具身智能研究的真实感、富物理模拟环境，承载大规模铰接物体数据集（延续 ShapeNet 与 PartNet），支持需要部件级精细理解的机器人视觉与交互任务，由 UCSD、Stanford 和 SFU 研究者合作开发。它通过 PyPI 以 <code>pip install sapien</code> 分发，需在带 NVIDIA、AMD 或 Intel GPU 的 Linux 上运行，并支持无显示 GPU 服务器的离屏渲染与虚拟桌面配置。3.0 版本重构核心为实体-组件系统，并支持 PhysX 5 GPU 模拟，可用于构建机器人学习环境。<br>入选：embodied ai。来源：主题检索。</li>
+<li><a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> · HTML · 813 star · 持续跟踪<br>VLA-Handbook 是一份面向希望进入 VLA（Vision-Language-Action）领域的算法工程师的全中文、实战导向学习与面试手册，重点覆盖机器人领域特有的挑战而非通用 CV/NLP 面试内容。仓库还提供按 15 个 VLA 方法族统计论文流量与趋势的 Daily Pulse、主题文章与论文订阅入口，以及数据采集选型、前沿论文解析和行业情报等专题材料。<br>入选：vision-language-action。来源：主题检索。</li>
+<li><a href="https://github.com/FluxVLA/FluxVLA">FluxVLA/FluxVLA</a> · Python · 807 star · 持续跟踪<br>FluxVLA 是一个面向具身智能的全栈、端到端 VLA 工程平台，旨在打通从数据到真实机器人部署的完整工程闭环。它主要服务于 VLA 研究与开发，通过统一配置、标准化接口、模块解耦和可部署性等设计，降低该领域的工程门槛，为产学研提供标准化基础。平台支持移动操作、桌面整理、双臂叠布和包内取物等真实机器人任务，并在 LIBERO 基准上给出性能结果。<br>入选：embodied ai。来源：主题检索。</li>
+<li><a href="https://github.com/terminators2025/RealMirror">terminators2025/RealMirror</a> · JavaScript · 787 star · 持续跟踪<br>RealMirror 是一个综合性的开源具身智能 VLA 平台，面向具身智能与机器人学习研究者，提供遥操作、数据采集与模型评测的一体化工具链。平台开源了 Isaac Sim 侧控制栈与 XR-Linker WebXR 传输的完整遥操作方案，并支持基于 PICO 的手势遥操作；同时提出 Seed2Scale 大规模上肢轨迹自动生成方案，配套视觉物理回放工具与量化评估结果。<br>入选：embodied ai。来源：主题检索。</li>
+<li><a href="https://github.com/spear-sim/spear">spear-sim/spear</a> · C++ · 626 star · 持续跟踪<br>SPEAR 是一个面向真实感具身智能研究的模拟器，其核心是可通过模块化插件架构连接并编程控制任意 Unreal Engine 应用的 Python 库，旨在解决现有真实感模拟器在通用性、可编程性和渲染速度上的不足。它向 Python 暴露超过 1.4 万个 UE 函数，单实例能以 73 帧每秒将 1920x1080 真实感图像直接渲染到 NumPy 数组，并提供非漫反射本征图像分解、材质 ID 和基于物理的着色参数等真值模态。它还引入高层编程模型，支持在单个 UE 帧内确定性执行带任意数据依赖的复杂工作图，并已在多种具身智能体控制、城市级渲染和与 MuJoCo 协同仿真等示例中得到验证。<br>入选：embodied ai。来源：主题检索。</li>
+</ul>
+<h3>视觉算法</h3>
+<h4>理解</h4>
+<ul>
+<li><a href="https://github.com/HKUDS/VideoAgent">HKUDS/VideoAgent</a> · Python · 2214 star · 首次收录<br>VideoAgent 是面向视频理解、编辑与再创作的一体化智能体框架（EMNLP2026），以 Python 实现，供研究者与开发者用自然语言对话完成视频相关任务。它针对视频内容分析、片段剪辑组装和生成式再创作等需求，提供多模态智能体框架，支持意图分析、自主工具使用与规划，并能生成包含详细工作流的多模态产物及视频概览。<br>入选：video understanding。来源：主题检索。</li>
+<li><a href="https://github.com/oil-oil/dsh-vision">oil-oil/dsh-vision</a> · TypeScript · 91 star · 首次收录<br>dsh-vision 是 DeepSeek Harness 的 TypeScript 插件，为 Harness 提供接近原生的图像理解能力。它让支持视觉的主模型直接接收原始图片；当主模型为纯文本模型（如 deepseek-official）时，插件调用独立视觉模型观察原图，并将结果作为不可信附件上下文注入，由原 DeepSeek 模型生成最终答案，云端视觉不可用时回退到 macOS Vision 或 Tesseract。插件不替换用户选定的主模型，支持多图联合分析，用户任务原样转发，并保留官方适配器的模型目录、设置与凭据，同时在设置中提供 Vision Recognition 配置卡。<br>入选：image understanding。来源：主题检索。</li>
+<li><a href="https://github.com/Tencent/WeMM-Video">Tencent/WeMM-Video</a> · Python · 305 star · 显著涨星<br>WeMM-Video 是腾讯微信视觉团队开源的中英双语全模态基础模型系列，面向音视频联合理解与推理研究，接受文本、图像、音频和视频输入并生成文本回复，视频输入可同时利用画面与原始音轨。该系列包含 2B、4B、9B 稠密模型和 35B-A3B 混合专家模型，提供快速直接回复的 Instruct 模式与支持显式多步推理的 Thinking 模式，并在约 1.2 万亿多模态 token 上经渐进式预训练和多阶段后训练而成。<br>入选：video understanding。来源：主题检索。</li>
+<li><a href="https://github.com/Neywa-Labs/mlx-vlm">Neywa-Labs/mlx-vlm</a> · Python · 5982 star · 持续跟踪<br>MLX-VLM 是一个基于 MLX 的 Python 包，用于在 Apple Silicon Mac 上本地运行和微调视觉语言模型，支持文本、图像、视频和音频输入。它面向需要在本地进行多模态模型推理与微调的研究者，提供命令行、Gradio 聊天界面和 FastAPI 服务等使用方式，并包含投机解码、连续批处理、前缀缓存、KV 缓存量化、视觉特征缓存和分布式推理等能力。<br>入选：vision language model。来源：主题检索。</li>
+<li><a href="https://github.com/openclaw/Peekaboo">openclaw/Peekaboo</a> · Swift · 5578 star · 持续跟踪<br>Peekaboo 是一个用 Swift 编写的 macOS 命令行工具与可选 MCP 服务器，也提供菜单栏应用，用于截取单个应用或整个系统的屏幕截图，并可通过本地或远程 AI 模型进行可选的视觉问答。它面向需要让 AI 代理“看见”屏幕并执行原生 UI 自动化的研究者与开发者，支持屏幕捕获、辅助功能检查与原生 UI 自动化，既可单独使用，也能让内置代理规划多步任务，或将同一套工具集暴露给 MCP 客户端。<br>入选：visual question answering。来源：主题检索。</li>
+<li><a href="https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization">NVIDIA-AI-Blueprints/video-search-and-summarization</a> · Python · 2031 star · 持续跟踪<br>这是 NVIDIA 面向视频搜索与摘要的 AI Blueprint（VSS），一个基于 Python 的 GPU 加速参考架构，用于构建能对实时或录制视频进行搜索、分析、摘要与推理的视频分析智能体。它面向需要自然语言视频检索、视觉问答、告警核验、片段提取和长视频摘要的研究与开发场景，结合 Cosmos 等视觉语言模型、Nemotron 等大语言模型、RAG 与 NVIDIA NIM 微服务，并按实时视频智能、下游分析、智能体与离线处理三部分组织处理流程。<br>入选：vision language model。来源：主题检索。</li>
+<li><a href="https://github.com/OpenMOSS/MOSS-VL">OpenMOSS/MOSS-VL</a> · C++ · 847 star · 持续跟踪<br>MOSS-VL 是 MOSS AI、OpenMOSS 与上海创智学院（SII）联合发布的开放权重 11B 模型系列，面向长视频与实时视频理解，基于统一的 cross-attention 架构，包含 MOSS-VL-Realtime 等三个模型。其中 MOSS-VL-Realtime 支持对连续视频流的实时交互，可在任意时刻被打断、边看边答，并自行决定何时响应。该系列面向需要长视频与实时视频理解能力的研究者，提供开放权重及配套的快速开始、实时与离线推理入口。<br>入选：video understanding。来源：主题检索。</li>
+<li><a href="https://github.com/zfkarl/MedJev">zfkarl/MedJev</a> · Python · 318 star · 持续跟踪<br>MedJev 是一个面向医学图像理解研究的视觉语言决策模型仓库，其 MedJev-4B 模型基于 Qwen3.5-4B 构建，用于在单次前向传播中为图像、问题及全部候选答案打分，从而避免逐 token 生成与答案解析。该模型通过裁剪语言层深度并保留视觉编码器与全部视觉 token，配合基于预训练查询—键几何的残差决策头，实现快速且有效的医学图像理解。材料显示其在四个基准上相较 20 个 4B 至 9B 规模的通用与医学视觉语言模型取得更高准确率与更低端到端延迟，并较自身骨干平均准确率提升 7.93 点、回答速度提升 6.04 倍。<br>入选：image understanding。来源：主题检索。</li>
+<li><a href="https://github.com/kairyou/agent-tools">kairyou/agent-tools</a> · JavaScript · 187 star · 持续跟踪<br>kairyou/agent-tools 是一个用 JavaScript 编写、需 Node.js 22 及以上版本的可复用编码代理技能与集成集合，面向兼容的编码代理及其使用者。它提供 at-commit、at-review、at-simplify、at-zentao 等技能，用于生成提交信息、审查本地改动或托管的 PR/MR、简化代码以及处理禅道缺陷、任务和工时，并按代理安装状态栏、网关用量、图像理解与会话日志等运行时能力。<br>入选：image understanding。来源：主题检索。</li>
+<li><a href="https://github.com/Xuchen-Li/llm-arxiv-daily">Xuchen-Li/llm-arxiv-daily</a> · Python · 146 star · 持续跟踪<br>该仓库是一个用 Python 编写的 arXiv 论文自动追踪工具，借助 GitHub Actions 定期更新 LLM Reasoning、LLM Evaluation、LLM &amp; MLLM 以及 Video Understanding 四个方向的最新论文。它面向需要持续跟进上述领域进展的研究者，按主题分节列出论文的发布日期、标题、作者、PDF 链接与代码链接，便于快速浏览与检索。<br>入选：video understanding。来源：主题检索。</li>
+<li><a href="https://github.com/anvo25/vlms-are-biased">anvo25/vlms-are-biased</a> · Python · 117 star · 持续跟踪<br>该仓库是 ICLR 2026 论文《Vision Language Models are Biased》的配套代码与数据，用 Python 实现，面向研究视觉语言模型偏见的研究者。它考察大语言模型从互联网习得的先验知识如何影响视觉语言模型在计数与识别等客观视觉任务上的准确率，发现先进模型存在明显偏见，例如无法识别三条纹 Adidas 标志被加上第四条条纹，在覆盖动物、标志、国际象棋、棋盘、视错觉和图案网格等 7 个领域的计数任务上平均准确率仅为 17.05%。材料还指出，去除图像背景可使准确率提升近一倍（提高 21.09 个百分点），说明背景视觉线索会触发偏见；仓库同时提供 Hugging Face 数据集（v2 版本将视错觉特征改为红色并在问题中点名，另保留 ICLR 论文所用的 v1-legacy 配置）以及项目主页和 arXiv 链接。<br>入选：vision language model。来源：主题检索。</li>
+</ul>
+<h4>生成</h4>
+<ul>
+<li><a href="https://github.com/mylxsw/aidea">mylxsw/aidea</a> · Dart · 6931 star · 首次收录<br>AIdea 是一个用 Flutter 构建、代码完全开源的应用，集成主流大语言模型与图像生成模型，面向希望统一使用多种模型能力的研究者与开发者。项目正从多模型聊天客户端演进为可自主拥有的个人 AI Agent，V3 开发目标包括自主规划任务并调用工具执行、跨会话保留个人记忆并允许用户查看记忆内容，以及协调 Claude、GPT、Gemini、Grok、DeepSeek、Qwen、Kimi、GLM、Doubao、MiniMax 等模型家族，并支持通过 OpenRouter 和自定义 OpenAI 兼容端点接入。V3 尚在 main 分支开发未发布，日常使用或自托管应选用 V2（v2.x）。<br>入选：image generation model。来源：主题检索。</li>
+<li><a href="https://github.com/Anil-matcha/Seedance-3-API">Anil-matcha/Seedance-3-API</a> · 未知语言 · 2149 star · 首次收录<br>这是一个面向开发者的 Seedance 3.0 API Python SDK 与开发指南，通过 MuAPI 以单一 API key 调用 Seedance 3.0 的文生视频、图生视频及参考素材生成能力。项目同时跟踪 Seedance 3.0 Spicy（放宽审核）的可用性与 API key 获取方式，并沿用 Seedance-2-API 的简洁工作流，配套提供可运行示例与相关集成项目索引。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/q1uki/MoneyPrinterAICreate">q1uki/MoneyPrinterAICreate</a> · Python · 342 star · 首次收录<br>这是一个基于 MoneyPrinterTurbo 的 Python 短视频生成器，接入通义万相 Wan2.1 的文生视频与图生视频能力，用 AI 生成视频文案、分镜和提示词，再自动拼接为带字幕、配音、配乐的动态短视频。它主要面向需要批量制作短视频的研究者与创作者，支持人工修改分镜和提示词以增强可控性，并可选接入企业知识库生成文案。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/dayuwang401/VidRouteBench">dayuwang401/VidRouteBench</a> · Python · 277 star · 首次收录<br>VidRouteBench 是一个面向预算约束下文本到视频路由的基准，覆盖 7 个开源家族的 16 个模型×采样配置组合（成本跨度 121 倍），并提供 OPMU 冷启动路由方法。它基于 VBench、VBench-2.0 和 TA-Hard 的 1,625 条分组提示与 26,928 个带标注片段，提供冻结质量目标、多维度评分、重复种子噪声估计、加密测试集和密封新家族冷启动评估，且无需 GPU 即可在 CPU 上开发和评估路由器。其核心发现是弱模型多次采样并配合小型评判器保留最佳样本，可在同等成本下优于调用一次强模型。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/phil-haderer/pxc">phil-haderer/pxc</a> · Python · 260 star · 首次收录<br>PxC 是一个面向 PhotoCraft 的配套应用，把 Photoshop 风格的生成式 AI 功能引入 PhotoCraft，并在用户自己的电脑上通过 ComfyUI 调用本地 AI 模型运行。它主要解决在 PhotoCraft 中直接完成文生图、扩图、填充、移除、编辑和放大等生成任务的需求，结果会作为新图层出现在文档中。其亮点包括支持 Windows 与 Linux、提供对象点选（SAM 3）、图生图的 Denoise 滑块、按模型记忆自定义 LoRA，以及可解压即用的 Windows 便携版。<br>入选：text to image。来源：主题检索。</li>
+<li><a href="https://github.com/nihui/h3image-ncnn-vulkan">nihui/h3image-ncnn-vulkan</a> · C++ · 212 star · 首次收录<br>这是 MiniMax-H3-Image 的 ncnn 实现，基于 ncnn 推理框架和 Vulkan GPU 加速，支持文生图与多参考图编辑，面向需要在 Windows、Linux、macOS 上本地运行且不依赖 CUDA、PyTorch 或 Python 的研究者。其亮点包括 BF16 文本编码器与 DiT、FP32 视觉模块与 VAE、最多 10 张参考图、动态输出分辨率、批量生成、原生 6 步 PDD 检查点、自动权重流式加载与 VAE 分块，以及精确特征缓存和可选粗略模式；README 给出的对比数据显示其 DiT 单步耗时低于 stable-diffusion.cpp 的 Vulkan 版本。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/kayas881/WanGP-Kaggle">kayas881/WanGP-Kaggle</a> · Jupyter Notebook · 21 star · 首次收录<br>该仓库是一个 Jupyter Notebook，用于在 Kaggle 免费 T4 GPU 上运行上游 WanGP 视频生成模型，并保留了作者早期调试软件包与符号链接以使界面正常运行的排错记录。它面向希望在 Kaggle 环境中部署 WanGP 的研究者，提供上传笔记本、启用 GPU 与互联网、安装依赖后重启内核再启动 Gradio 界面的操作流程，并说明可切换 Wan 2.2、Wan 2.1、LTX Video、Hunyuan Video、Flux 等模型及 Text2Video、Image2Video 等任务类型。作者指出更简短的配置可参考 Wangp-new-kaggle，当前服务可用性与上游兼容性需重新核查。<br>入选：video generation model。来源：主题检索。</li>
+<li><a href="https://github.com/xiechun298/MotifFlow">xiechun298/MotifFlow</a> · 未知语言 · 16 star · 首次收录<br>MotifFlow 是一种面向 Rectified Flow Transformer（FLUX）的免训练、自包含风格迁移方法，旨在解决注意力注入在 FLUX 中主要只迁移颜色、难以呈现风格笔触与母题的问题。它基于冻结的 FLUX 模型，无需训练、适配器或额外图像编码器，通过引入风格对齐引导（利用模型自身注意力输出与注入注意力输出的差异来引导潜变量更新），并用单一强度参数控制从颜色迁移到明显笔触与母题的过渡。该方法还支持区域风格化与风格混合，并可扩展到 FLUX.2；仓库目前仅提供论文与项目页信息，代码尚未发布。<br>入选：rectified flow。来源：主题检索。</li>
+<li><a href="https://github.com/invoke-ai/InvokeAI">invoke-ai/InvokeAI</a> · TypeScript · 29253 star · 持续跟踪<br>InvokeAI 是一个免费开源的创意引擎，可在自有硬件上运行，面向专业创作者、艺术家和爱好者生成图像与视频。它把图像和视频生成、分层画布合成以及基于最新开放模型的节点工作流整合在同一个工作台中，支持局部重绘、区域提示、控制层、PSD 导出和带声音的视频生成等能力。<br>入选：video generation model。来源：主题检索。</li>
+<li><a href="https://github.com/FurkanGozukara/Stable-Diffusion">FurkanGozukara/Stable-Diffusion</a> · Jupyter Notebook · 2791 star · 持续跟踪<br>这是一个以 Jupyter Notebook 为主要载体的生成式 AI 教程与指南仓库，内容覆盖 FLUX、Stable Diffusion、SDXL、SD3 等图像生成模型，以及 LoRA 训练、微调、DreamBooth 等模型定制流程。它面向希望上手或深入这些工具的研究者与开发者，提供教程、指南、课程和 Notebook 形式的实践材料，并涉及 Automatic1111、Forge WebUI、SwarmUI、ComfyUI 等界面，以及 Google Colab、RunPod、Kaggle 等运行环境。仓库还包含 ControlNet、TTS 与语音克隆、动画与文本转视频、DeepFake 等主题，并链接到作者在 YouTube、Patreon、Udemy 等平台的相关课程与社区资源。<br>入选：text to video。来源：主题检索。</li>
+<li><a href="https://github.com/xdit-project/xDiT">xdit-project/xDiT</a> · Python · 2761 star · 持续跟踪<br>xDiT 是一个面向扩散 Transformer（DiTs）的可扩展推理引擎，用 Python 实现，可在单设备或多设备上运行图像、视频与音视频扩散模型。它通过 <code>xdit</code> 命令行工具选择模型、配置并行执行并保存生成结果与测量数据，支持大规模并行推理，例如用 <code>--ulysses_degree</code> 将注意力分布到多张 GPU 上。基础包包含 DistVAE 与 Yunchang，并提供 Cache-DiT 缓存和 TorchAO 量化等可选能力，具体功能因模型和硬件而异。<br>入选：diffusion transformer。来源：主题检索。</li>
+<li><a href="https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager">Tencent-Hunyuan/HunyuanWorld-Voyager</a> · Python · 1616 star · 持续跟踪<br>HunyuanWorld-Voyager 是腾讯混元开源的 Python 视频扩散框架，能够以单张图像和用户指定的相机路径为条件，生成世界一致的 RGBD 视频与三维点云序列。它主要面向需要沿自定义相机轨迹进行世界探索、并高效直接完成三维重建的研究者与开发者。其关键能力在于同时输出对齐的深度与 RGB 视频，并支持实时三维重建。<br>入选：video generation model。来源：主题检索。</li>
+<li><a href="https://github.com/visualbruno/3DGenStudio">visualbruno/3DGenStudio</a> · JavaScript · 845 star · 持续跟踪<br>3DGenStudio 是一个基于 JavaScript 的开源 AI 三维网格生产工作台，面向需要完整三维生成流程的研究者与创作者。它把文生图、图像编辑、网格生成、UV 展开和贴图等环节编排在同一个可视化工作区中，由 ComfyUI 与外部 API 驱动。材料还显示其具备网格编辑、自动重拓扑、自动 UV、绑定与动画、PBR 贴图生成以及批量项目阶段操作等能力。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/mrbizarro/Phosphene">mrbizarro/Phosphene</a> · Python · 581 star · 持续跟踪<br>Phosphene 是一款免费开源的 Mac 应用，面向希望在本地生成 AI 视频、图片、语音和歌曲的研究者与创作者，在 Apple Silicon 上离线运行 LTX-2.5、MiniMax H3（Hailuo）等模型，无需云端、API 密钥或 NVIDIA GPU。它支持带声音的文生视频与图生视频、唇形同步、角色 LoRA 训练，并可通过 Mac 应用或 Pinokio 安装，也能与 Claude Code、Codex 及任意 MCP 代理配合使用。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/lucidrains/rectified-flow-pytorch">lucidrains/rectified-flow-pytorch</a> · Python · 492 star · 持续跟踪<br>这是 lucidrains/rectified-flow-pytorch，一个用 PyTorch 实现 rectified flow 及其后续研究与改进的 Python 库，面向需要复现或试验该类流模型的研究者。它提供 RectifiedFlow、Reflow、Unet 等模块，并支持基于 accelerate 的 Trainer 训练与采样流程，示例涵盖 Oxford Flowers 数据集。材料还提到 LSD flow、SoFlow、Split Mean Flow、Unconstrained Alignment Flow 和 Laplacian 多尺度流匹配等实现。<br>入选：rectified flow。来源：主题检索。</li>
+<li><a href="https://github.com/Luciferbobo/KiT">Luciferbobo/KiT</a> · Python · 450 star · 持续跟踪<br>KiT 是一个基于扩散 Transformer 的金融 K 线（蜡烛图）时间序列预测基础模型，面向需要多粒度、多市场走势预测的研究者。它把多周期 K 线预测建模为条件路径生成，将原始 OHLCV 编码为五维对数比状态，并用流匹配在统一 token 序列上生成未来区间，同时保持历史部分逐位不变。模型在美国股票、中国 A 股和加密货币的七种时间粒度（1 分钟至 1 天）数据上训练，材料称其在收益预测和波动率预测上达到 SOTA，并提供已训练权重、评估与简单回测代码及演示数据。<br>入选：diffusion transformer。来源：主题检索。</li>
+<li><a href="https://github.com/beckettharriman/openfill">beckettharriman/openfill</a> · Python · 378 star · 持续跟踪<br>OpenFill 是一个面向 PhotoCraft 与 GIMP 3 的 Python 插件，提供生成式填充、对象移除、生成式扩展和文生图功能，主要解决在开源图像编辑器中替代 Adobe AI 编辑工具的需求。它通过 ComfyUI 在本地 GPU 上运行，生成内容留在本机，AI 后端随编辑器启动和关闭，用户以选区作为蒙版、结果落在可编辑图层上。材料显示其支持 Windows、Linux 和 macOS，并已适配 NVIDIA 与 AMD 显卡，但整体仍处于 Beta 阶段。<br>入选：text to image。来源：主题检索。</li>
+<li><a href="https://github.com/Bria-AI/FIBO">Bria-AI/FIBO</a> · Python · 367 star · 持续跟踪<br>FIBO 是 Bria-AI 发布的首个开源、JSON 原生的文本到图像模型，采用 Python 实现，面向需要可控、可预测且合规图像生成的专业工作流。它主要解决传统文生图模型偏重想象而控制力不足的问题，通过仅用长结构化 JSON 描述（可达 1000 词以上）训练，实现对光照、构图、色彩和相机设置的精确、可复现控制，并借助结构化描述带来的原生解耦支持定向迭代优化而不易发生提示漂移。模型规模为 8B 参数，强调高图像质量、强提示遵循和专业级控制，且训练数据全部来自授权数据。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/viiika/Meissonic">viiika/Meissonic</a> · Python · 348 star · 持续跟踪<br>Meissonic 是 ICLR 2025 论文的官方 Python 实现，聚焦于用掩码生成式 Transformer 进行高效高分辨率文本到图像合成。该仓库面向研究文本到图像生成的研究者，提供复兴掩码生成式 Transformer 路线、兼顾高分辨率与效率的实现代码。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/CodeGoat24/Pref-GRPO">CodeGoat24/Pref-GRPO</a> · Python · 282 star · 持续跟踪<br>Pref-GRPO 是论文《Pref-GRPO: Pairwise Preference Reward-based GRPO for Stable Text-to-Image Reinforcement Learning》的官方实现，用 Python 编写，面向文本到图像生成的研究者。它主要解决文本到图像强化学习中的稳定性问题，采用基于成对偏好奖励的 GRPO 方法。材料显示其支持 Z-Image、FLUX.1-Kontext-dev、FLUX.2-Klein、Qwen-Image-Edit、Wan2.2 等模型，并支持基于 UnifiedReward-Flex 的图像与视频生成 Pref-GRPO。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/neopen/story-shot-agent">neopen/story-shot-agent</a> · Python · 253 star · 持续跟踪<br>PenShot 是一个基于 Python 的剧本分镜智能体，面向电影、动漫、短剧和小说等剧本，将其自动解析为分镜片段并生成可供 Sora、Veo、Runway 等文生视频模型使用的连贯提示词。它基于 LLM，通过 LangGraph 与 LlamaIndex 实现多智能体协作和任意格式剧本解析，重点解决跨片段的角色与剧情一致性问题。系统支持 MCP、REST API、Function Calls 与 A2A 集成，便于研究者接入现有流程。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/cafermutluozkan/free-ai-notebooks">cafermutluozkan/free-ai-notebooks</a> · Jupyter Notebook · 251 star · 持续跟踪<br>该仓库是面向研究者的免费即用型 AI Jupyter Notebook 合集，覆盖文生视频、图生视频、语音克隆、TTS、AI 音乐、图像 4K 超分与修复、文生图、3D 高斯泼溅、文生动作、语音转录和音频驱动数字人等任务。它主要解决在有限算力下快速复现和试用前沿模型的问题，可在 Kaggle、Colab、HuggingFace Spaces、Paperspace、Vast.ai 等平台一键启动，无需配置环境。各 Notebook 内置 Gradio 界面、进度条、错误处理和 GPU 显存管理，并提供 CPU 基准测试。<br>入选：text-to-video。来源：主题检索。</li>
+<li><a href="https://github.com/dickpy/dsh-imagegen">dickpy/dsh-imagegen</a> · TypeScript · 222 star · 持续跟踪<br>dsh-imagegen 是面向 DeepSeek Harness Web GUI 的 AI 生图插件，以 TypeScript 实现，通过兼容 OpenAI 的接口（gpt-image-2）提供文生图与图生图能力。它面向需要在 DSH 中完成生成、编辑与管理的用户，提供无限画布、提示词反推、电商套图、画廊与历史等能力，并支持跨设备共享历史记录以接续创作。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/aws-samples/amazon-sagemaker-generativeai">aws-samples/amazon-sagemaker-generativeai</a> · Jupyter Notebook · 221 star · 持续跟踪<br>这是一个基于 Amazon SageMaker AI 的生成式 AI 工作流示例仓库，以 Jupyter Notebook 形式提供从基础概念到企业级部署的端到端实现，覆盖文本生成、文生图与提示工程等场景。它主要面向希望在 SageMaker 上训练、微调和部署生成式 AI 模型的研究者与开发者，提供配置驱动的微调配方，支持 20 多个基础模型以及 QLoRA、Spectrum、全量微调三种策略，并自动处理数据格式化、适配器合并与评估。仓库还包含分布式训练（DDP、FSDP、DeepSpeed ZeRO-3）、强化学习（DPO、GRPO）、RAG、智能体与 MLOps 自动化等深入实践。<br>入选：text-to-image。来源：主题检索。</li>
+<li><a href="https://github.com/KTH-RPL/VG3R">KTH-RPL/VG3R</a> · Python · 25 star · 持续跟踪<br>VG3R 是一个将预训练视频生成模型改造成前馈三维重建模型的 Python 项目，面向需要从视频直接获取场景几何的研究者。它从输入视频中预测每一帧的深度与相机参数（位姿、内参）以及场景点云，且无需迭代去噪或测试时优化。其亮点是用单一网络同时输出视频深度、相机与点云，并支持任意长度视频（材料提到最长 37 帧）。<br>入选：video generation model。来源：主题检索。</li>
+<li><a href="https://github.com/marianlupascu/OT-RF">marianlupascu/OT-RF</a> · Python · 12 star · 持续跟踪<br>这是 WACV 2026 论文《Optimal Transport for Rectified Flow Image Editing: Unifying Inversion-Based and Direct Methods》的官方 Python 代码，面向图像编辑研究者。它提出 Transport-Guided Rectified Flow Image Editing 统一框架，将 rectified flow 与最优传输理论结合，同时涵盖基于反演的 RF-Inversion+OTC 与免反演的 FlowEdit+OTC 两类语义图像编辑方法。代码扩展了 Hugging Face Diffusers，以支持基于 FLUX 模型的 OT 引导 rectified flow 反演与编辑。<br>入选：rectified flow。来源：主题检索。</li>
+<li><a href="https://github.com/CLendering/ReFP-AD">CLendering/ReFP-AD</a> · Python · 11 star · 持续跟踪<br>ReFP-AD 是 ECCV 2026 论文的官方 Python 代码，面向视觉异常检测研究，用能量模型在高维视觉基础模型 token 空间中进行密度建模。它针对 DINOv2 token 空间各向异性强、相关性高导致有限步 Langevin 动力学负采样不稳定的问题，先以 OT 耦合的整流流把 token 变换到条件良好的潜空间，再用持久对比散度与预条件 SGLD 训练无约束 EBM，并以能量梯度范数作为局部恢复力信号检测异常。材料显示其在统一协议下于 MVTec-AD 取得图像与像素 AUROC 98.6 和 97.9，在 VisA 取得 97.3 和 99.0，且消融表明去掉整流流预条件会明显降低图像 AUROC。<br>入选：rectified flow。来源：主题检索。</li>
+<li><a href="https://github.com/chrisimmel/calliope">chrisimmel/calliope</a> · Python · 7 star · 持续跟踪<br>Calliope 是一个用 Python 编写的实验性智能体框架，面向希望创作交互式艺术作品的艺术家与研究者，将大语言模型、图像生成模型、计算机视觉和向量数据库等现代 AI 工具结合起来，动态生成图像、视频、文本与声音。其核心是灵活的服务与 API，接收图像、文本和语音输入，经艺术家定义的可插拔“故事策略”模块和 AI 模型流水线处理，使作品能感知并回应周围环境中的事物、人物与声音。关键技术亮点包括多模态 LLM 与 Azure 计算机视觉联合解析图像、LLM 序列生成叙事并由图像或视频模型配图，以及基于 Pinecone 向量数据库的语义检索与定时 ETL 索引流程。<br>入选：image generation model。来源：主题检索。</li>
+<li><a href="https://github.com/PierrunoYT/Z-Image-Pinokio">PierrunoYT/Z-Image-Pinokio</a> · Python · 6 star · 持续跟踪<br>这是一个面向 Pinokio 的 Z-Image-Turbo 图像生成 Gradio 界面，基于通义 MAI 的 6B 参数 Turbo 模型，支持 8 步快速出图，并提供尺寸、步数、引导系数和随机种子的可调控制。它主要解决模型依赖安装与运行环境配置问题：Pinokio 可一键创建虚拟环境、按 GPU 平台安装 PyTorch 与固定版本依赖，并下载约 12GB 模型。技术亮点包括 CUDA/ROCm 下可选的 sequential、model、none 三档显存卸载模式，以及首次生成加载模型、后续请求复用模型的机制。<br>入选：image generation model。来源：主题检索。</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<h3>打印与建模</h3>
+<ul>
+<li><a href="https://github.com/Text-to-CadQuery/Text-to-CadQuery">Text-to-CadQuery/Text-to-CadQuery</a> · Python · 128 star · 首次收录<br>Text-to-CadQuery 是 IEEE T-ASE 论文的官方仓库，研究用预训练语言模型从自然语言描述直接生成可执行的 CadQuery Python 程序，避免依赖任务专用的 CAD 解码器。仓库提供确定性的 cad_vec 到 CadQuery 转换与 B-rep 验证流程、Qwen2.5 全参数 SFT 训练脚本以及推理和评测工具，并配套 175,764 条可执行 CadQuery 脚本数据集与 0.5B 至 7B 的微调模型，面向文本到 CAD 生成方向的研究者使用。<br>入选：text-to-cad。来源：主题检索。</li>
+<li><a href="https://github.com/earthtojake/text-to-cad">earthtojake/text-to-cad</a> · Python · 28225 star · 持续跟踪<br>text-to-cad 是一个用 AI 设计实体产品的 Python 项目，通过插件形式接入 Claude Code、Codex、Cursor 等多种智能体，让用户用自然语言请求零件或装配体。智能体据此编写基于 build123d 与 OpenCASCADE 的 Python 脚本，生成 STEP、GLB、STL、3MF 等三维模型及用于激光和水刀切割的 DXF 轮廓与展开图，并支持机构关节与动画、在查看器中实时显示。它还提供面向制造检查、绘图以及连接 3D 打印、钣金和 CNC 服务的本地工作流，并包含电路板相关能力。<br>入选：text-to-cad。来源：主题检索。</li>
+<li><a href="https://github.com/Adam-CAD/CADAM">Adam-CAD/CADAM</a> · TypeScript · 5486 star · 持续跟踪<br>CADAM 是一个开源文本到 CAD 的 Web 应用，用 TypeScript 开发，面向需要在浏览器中快速生成三维 CAD 模型的研究者与开发者。它主要解决从自然语言和图像生成 CAD 模型的问题，并提供参数化滑块用于即时调整尺寸。关键技术能力包括基于 WebAssembly 在浏览器内运行、支持导出 .STL、.SCAD 和 .DXF 格式，以及集成 BOSL、BOSL2 和 MCAD 库。<br>入选：text-to-cad。来源：主题检索。</li>
+<li><a href="https://github.com/armpro24-blip/cad-cae-copilot">armpro24-blip/cad-cae-copilot</a> · Python · 107 star · 持续跟踪<br>CAD/CAE Copilot 是一个面向 AI 智能体的 AI 原生 CAD/CAE/CAX 工作台，用 Python 实现，支持从工程规格文本生成可编辑、可验证的真实 CAD 模型并延伸到 CAE 流程。它主要解决 AI CAD 工具只停留在生成图片、无法产出可复现工程产物的问题，面向需要文本转 CAD/CAE 的研究者与工程用户。关键技术能力包括基于 build123d/OpenCASCADE 的真实几何、STEP/STL/GLB 导出、命名零件与可编辑参数、稳定拓扑指针、确定性评审，以及 MCP 服务器工具，并将全部产物保存在可复现的 <code>.aieng</code> 包中。<br>入选：text-to-cad。来源：主题检索。</li>
+<li><a href="https://github.com/KittyCAD/text-to-cad-blender-addon">KittyCAD/text-to-cad-blender-addon</a> · Python · 38 star · 持续跟踪<br>这是一个用于在 Blender 中调用 Zoo Text-to-CAD API 的 Python 插件，用户通过文本提示、输出格式和输出目录三项输入生成并下载 CAD 模型。插件需配置 KITTYCAD_API_TOKEN 环境变量，可通过快捷键 ctrl+shift+T 或对象模式下的 Add 菜单启动，处理提示时可能耗时数分钟，需在仪表盘查看进度。README 说明其更适合描述单一几何对象而非复杂装配体，并建议提示尽量明确具体。<br>入选：blender、text-to-cad。来源：主题检索。</li>
+<li><a href="https://github.com/Masoudjafaripour/Vibe_CADing">Masoudjafaripour/Vibe_CADing</a> · C++ · 17 star · 持续跟踪<br>Vibe-CADing 是一个面向文本到 CAD 设计流程的条件 CAD 生成与检索仓库，核心思路是“几何即代码”：由 LLM 将形状写成程序，程序执行后把错误回传给 LLM 修复。它面向需要从文本提示生成、细化与复用三维 CAD 零件的研究者，提供 CadQuery/build123d 的 B-rep/STEP 生成与 GLSL SDF 隐式曲面渲染，并包含体素生成模型、自回归二维 CAD 布局生成、基于开源 CAD 库的 RAG、几何反馈与可制造性评分以及多智能体编排等模块。<br>入选：text-to-cad。来源：主题检索。</li>
+</ul>
+<h2>量化交易</h2>
+<h3>综合</h3>
+<ul>
+<li><a href="https://github.com/Mathieu2301/TickWire">Mathieu2301/TickWire</a> · TypeScript · 6016 star · 首次收录<br>TickWire 是一个面向 TypeScript 的开源市场数据工具包，通过官方交易所与经纪商 API 获取行情，主要服务于需要程序化行情、告警与回测的交易研究者和编写代码的 AI 代理。它提供实时价格、K 线与成交，本地缓存完整历史，内置 RSI、MACD、均线、布林带、ATR、VWAP 等指标，并支持计入手续费与滑点的回测。数据源覆盖加密、美股、股票与期货、外汇与黄金，也可接入自建数据源或经纪商并交叉校验，下单可在模拟或真实账户中按设定限额执行。<br>入选：backtest。来源：主题检索。</li>
+<li><a href="https://github.com/freqtrade/freqtrade-strategies">freqtrade/freqtrade-strategies</a> · Python · 5700 star · 首次收录<br>这是面向 Freqtrade 交易机器人的免费买卖策略集合，使用 Python 编写，要求 Freqtrade 版本为 2022.4 或更新。仓库中的策略主要作为用户编写自身策略的起点而非可直接使用的成品，需结合所用交易所、交易对、时间周期和回测区间自行回测评估，且仅限教育用途。<br>入选：freqtrade。来源：主题检索。</li>
+<li><a href="https://github.com/atilaahmettaner/tradingmcp">atilaahmettaner/tradingmcp</a> · Python · 5376 star · 首次收录<br>TradingMCP 是一个用 Python 编写的开源 MCP 服务器，为 Claude、ChatGPT、Cursor、Copilot 等 MCP 客户端提供股票、ETF、指数、加密货币、外汇和金属的市场数据与技术分析能力。它主要解决 AI 助手在行情查询、期权、聪明钱分析、滚动前向回测和新闻情绪等方面的分析需求，共提供 13 个工具。该服务器支持免费自托管，也提供托管版本 TradingMCP，可在聊天中直接绘制图表和市场面板。<br>入选：backtest。来源：主题检索。</li>
+<li><a href="https://github.com/ranaroussi/qtpylib">ranaroussi/qtpylib</a> · Python · 2270 star · 首次收录<br>QTPyLib 是一个用 Python 编写的事件驱动算法交易库，面向希望专注交易逻辑本身、无需自行搭建底层基础设施的研究者与开发者，支持回测以及通过 Interactive Brokers 进行模拟交易和实盘交易。它通过持续运行的 Blotter 采集行情并将 Tick、Bar 和 Trade 数据存入 MySQL 供后续分析与回测，采用基于 ZeroMQ 的发布/订阅架构实现单个 Blotter 与多个算法通信，支持按订单簿、报价、时间、Tick 或成交量设定策略粒度，行情事件采用异步非阻塞架构，并内置多种常用指标且与 TA-Lib 集成。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/ivopetiz/algotrading">ivopetiz/algotrading</a> · Python · 1725 star · 首次收录<br>这是一个用 Python 编写的加密货币算法交易框架，提供构建和运行交易机器人、回测策略以及辅助交易的工具，并支持简单止损与移动止损。它可直接使用交易所 API 数据，也可从数据库或 CSV 文件读取数据，适用于数据驱动和事件驱动系统，目前仅面向加密市场。框架包含实时、逐笔和回测三种运行模式，实时模式可使用真实资金、模拟交易或向用户发出买卖提醒。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/tradoor-terminal/tradoor">tradoor-terminal/tradoor</a> · TypeScript · 490 star · 首次收录<br>Tradoor 是一个用 TypeScript 开发的开源浏览器端加密货币交易终端，面向需要实时行情分析的研究者与交易者，提供图表、订单簿热力图、DOM、footprint、TPO 市场轮廓和订单流等功能，数据来自 17 家交易所。它支持指标告警推送至 Telegram、Discord 或系统推送，并包含回测、用 Frost Script 编写自定义指标、交易日志和模拟交易。其关键技术亮点是采用 Rust 引擎编译为 WebAssembly，并结合 WebGL2 与 OffscreenCanvas 实现高性能绘制。<br>入选：backtest、order book。来源：主题检索。</li>
+<li><a href="https://github.com/Mmittal57/wealthlab-pro-9">Mmittal57/wealthlab-pro-9</a> · Rust · 152 star · 首次收录<br>Wealthlab Pro 9 是面向 Windows 10/11 的桌面算法交易与回测平台，主要供独立量化开发者和系统化交易者使用，将策略研究与执行信号生成集中在一处。它支持用 C# 和 Python 编写策略源码，并针对整个投资组合而非单一标的进行历史回测，同时提供遗传优化器自动搜索参数空间，以及多券商订单路由，把信号发送到已连接的券商。策略文件以普通 C# 或 Python 源码保存在磁盘上，便于用 Git 版本管理；平台本身侧重测试与信号生成，成交仍发生在券商终端。<br>入选：backtesting、backtest、algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/anand-simsek/fibotrader-pro">anand-simsek/fibotrader-pro</a> · Rust · 150 star · 首次收录<br>Fibotrader Pro 是一个面向 Windows 10/11 的 Rust 桌面算法交易平台，供散户交易者和量化开发者在投入真实资金前构建、回测和模拟交易策略。它把策略回测、模拟盘交易、实时行情数据源和风险控制集成在单一应用中，将策略视为可测试对象，支持在历史数据上回放、用模拟行情前向测试，再考虑接入真实账户。平台读取本地历史价格文件并连接流式数据提供商，策略与结果保存在自有项目文件夹中，模拟路径默认不接触真实账户。<br>入选：backtesting、backtest、algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/Magica-Chen/GaussWorldTrader">Magica-Chen/GaussWorldTrader</a> · Python · 115 star · 首次收录<br>Gauss World Trader 是一个基于 Python 的算法交易工作区，通过 Alpaca Market API 接入行情与交易，并整合 Finnhub 新闻和 FRED 经济数据，面向需要在统一流程中完成市场研究、策略回测与受监督交易的研究者。它支持股票、加密货币和期权，提供回测、滚动前向测试与账户适配性检查，并以四种会话角色和可审计控制来监督已批准的交易会话。仓库还附带基础策略和无需 API 密钥即可运行的离线合成数据仪表盘预览，便于先熟悉界面再构建自有策略。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/freqtrade/freqtrade">freqtrade/freqtrade</a> · Python · 57625 star · 持续跟踪<br>Freqtrade 是一个用 Python 编写的免费开源加密货币交易机器人，面向需要自动化交易与策略研究的研究者，支持多家主流现货及期货交易所，并可通过 Telegram 或 WebUI 控制。它提供回测、绘图和资金管理工具，并支持通过机器学习进行策略优化，便于在实盘前进行策略验证与评估。<br>入选：freqtrade。来源：主题检索。</li>
+<li><a href="https://github.com/QuantConnect/Lean">QuantConnect/Lean</a> · C# · 22917 star · 持续跟踪<br>QuantConnect/Lean 是一个用 C# 编写、支持 Python 与 C# 的事件驱动算法交易引擎，面向量化研究者与交易策略开发者。它提供开箱即用的另类数据与实盘交易支持，并采用模块化设计，各组件可插拔、可定制，且为主要插件点附带模型。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/OpenByteInc/QuantDinger">OpenByteInc/QuantDinger</a> · Python · 14254 star · 持续跟踪<br>QuantDinger 是 Open Byte Inc. 开源的自托管 AI 量化研究平台，面向需要把交易想法落地为可审计流程的研究者与开发者。它将 AI 研究、Python 策略编写、因子发现、回测、优化、模拟与实盘多资产执行、风险控制、监控、MCP 及多租户 SaaS 整合在同一套自托管技术栈中，支持从研究到策略代码、回测、模拟/实盘执行再到监控的完整链路。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> · C# · 11206 star · 持续跟踪<br>StockSharp（简称 S#）是一个用 C# 编写的免费开源算法交易与量化交易平台，面向需要在全球多类市场开发交易机器人的研究者与开发者，支持股票、期货、期权、外汇、加密货币和比特币等市场的手动与自动交易（含常规及高频策略）。平台提供 Designer 可视化策略设计器（支持鼠标搭建策略、内置 C# 编辑器、自定义指标、调试器与团队共享），以及 Hydra 市场数据自动加载与存储工具（多数据源、高压缩比、API 访问、导出与定时任务）。其连接能力覆盖 Binance、MT4/MT5、FIX/FAST、InteractiveBrokers、Coinbase、Kraken 等大量交易接口。<br>入选：quantitative trading、algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/Superalgos/Superalgos">Superalgos/Superalgos</a> · JavaScript · 5837 star · 持续跟踪<br>Superalgos 是一个免费、开源的加密货币交易机器人平台，采用 JavaScript 开发，面向希望以可视化方式设计交易策略的零售交易者与研究者。它主要解决从策略设计到验证部署的完整流程问题，提供集成图表系统、数据挖掘、回测、模拟交易以及多服务器机器人部署等能力。项目同时以社区所有、代币激励的去中心化社交交易网络形式组织，鼓励贡献者参与开发。<br>入选：backtesting、backtest、algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/chrisleekr/binance-trading-bot">chrisleekr/binance-trading-bot</a> · TypeScript · 5634 star · 持续跟踪<br>这是一个用 TypeScript 编写的自托管币安自动交易机器人，用户在自己的服务器上运行并通过 API key 连接币安账户，由机器人监控行情并代为下单。它主要面向需要自动化执行交易策略的研究者与开发者，提供可插拔策略（内置网格、动量、再平衡）、历史回测、实时仪表盘，并支持通过 MCP 接入 AI agent。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/fasiondog/hikyuu">fasiondog/hikyuu</a> · C++ · 3811 star · 持续跟踪<br>Hikyuu 是一个用 C++/Python 编写的开源高性能量化研究框架，主要面向策略分析与回测，服务于交易模型研发者。它强调交易理论与金融语义的完整性和正确性，覆盖成交、成本、除权除息、绩效约定等完整交易链条，并支持组合与策略同构、任意深度嵌套及组件自由替换。其高性能引擎面向全市场多策略研究，材料示例显示在 ARM 单板计算机上对 3547 只非指数证券进行 2015—2026 年回测约需 13 秒。<br>入选：quantitative trading、backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/edtechre/pybroker">edtechre/pybroker</a> · Python · 3732 star · 持续跟踪<br>PyBroker 是一个基于 Python 的算法交易框架，重点支持使用机器学习开发交易策略，面向希望用 Python 与机器学习改进交易策略的研究者。它提供基于 NumPy 构建并用 Numba 加速的快速回测引擎，便于创建交易规则与模型并在多标的、多时间间隔上整合交易信号。其能力还包括接入 Alpaca、Yahoo Finance、AKShare 或自定义数据源的历史数据，使用 Walkforward Analysis 进行模型训练与回测，采用随机 bootstrapping 计算交易指标，并借助 Optuna 进行参数优化。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/iterativv/NostalgiaForInfinity">iterativv/NostalgiaForInfinity</a> · Python · 3559 star · 持续跟踪<br>NostalgiaForInfinity 是面向 Freqtrade 加密货币交易机器人的 Python 交易策略，供研究者回测与部署使用。它建议同时开 6 至 12 笔交易、搭配 40 至 80 个交易对，优先稳定币交易对并屏蔽杠杆代币，且要求使用 5 分钟时间框架。仓库还提供独立脚本与 Docker Compose 的 nfi-updater 边车服务，用于自动更新策略、黑名单和交易对列表，并可选重启容器和发送 Telegram 通知。<br>入选：freqtrade。来源：主题检索。</li>
+<li><a href="https://github.com/diced/zipline">diced/zipline</a> · TypeScript · 3541 star · 持续跟踪<br>Zipline 是一个用 TypeScript 开发的 ShareX/文件上传服务器，面向需要自建文件分享服务的研究者与团队，主打易用、功能丰富和快速部署。它支持上传任意文件，并提供文件夹、标签、URL 短链、嵌入、OAuth2、2FA、Passkeys、密码保护、图片压缩、视频缩略图、API、PWA、配额与自定义主题等能力，推荐通过 Docker 配合 PostgreSQL 运行。<br>入选：zipline。来源：主题检索。</li>
+<li><a href="https://github.com/quantskills/quantskills">quantskills/quantskills</a> · JavaScript · 3058 star · 持续跟踪<br>QuantSkills 是面向 AI Agent 的开源量化 Skill 与 Agent 社区目录，由 PandaAI 发起，覆盖从数据、因子研究、回测验证到风险监控与交易自动化的完整链路。它主要解决量化能力难以发现、安装、审阅与组合的问题，供研究者和 AI Agent 按说明、数据来源与风险边界自行验证并复用。目录以公开元数据快照呈现资产与分类，并提供 Skill/Agent 模板、注册表与社区规则等入口。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/pmorissette/bt">pmorissette/bt</a> · Python · 3047 star · 持续跟踪<br>bt 是一个面向 Python 的灵活回测库，用于构建、测试和比较投资策略。它把策略逻辑与历史价格数据结合，跟踪组合持仓与交易，并通过 ffn 提供绩效统计和图表。其亮点是可用可复用的 Python 组件组合调度、选券、加权与再平衡算法，支持策略嵌套成组合树、配置佣金与交易成本模型，并比较收益、权重、交易和回撤等结果。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/cashapp/zipline">cashapp/zipline</a> · C · 2321 star · 持续跟踪<br>Zipline 是一个让 Kotlin/JVM 和 Kotlin/Native 程序运行 Kotlin/JS 库的库，主要面向需要在移动应用中实现持续部署、用户可定制行为与插件系统、业务规则更新或内容刷新的开发者。它通过嵌入小巧快速的 QuickJS JavaScript 引擎来执行 JavaScript 代码，并提供 ZiplineLoader 处理代码下载、缓存与加载，使获取代码像获取数据一样简单。<br>入选：zipline。来源：主题检索。</li>
+<li><a href="https://github.com/coding-kitties/investing-algorithm-framework">coding-kitties/investing-algorithm-framework</a> · Python · 2287 star · 持续跟踪<br>Investing Algorithm Framework 是一个基于 Python 的量化交易框架，面向需要开发、回测和部署自动化交易算法与交易机器人的研究者与开发者。它旨在解决策略从研究到上线需重复改写的问题，支持一次定义策略后依次进行向量化回测、事件驱动模拟验证、在交互式仪表盘中查看结果，并直接部署同一策略而无需重写。<br>入选：quantitative trading、backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/Lumiwealth/lumibot">Lumiwealth/lumibot</a> · Python · 2281 star · 持续跟踪<br>LumiBot 是一个免费开源的 Python 交易框架，用于构建交易机器人，支持用户编写交易规则、由 AI 代理做决策或两者结合。它面向量化研究者与交易策略开发者，解决从策略回测到实盘执行的一致性问题：同一策略类可在历史数据上回测并查看图表、成交与日志，也可切换数据源和券商运行器进行模拟或实盘交易。其亮点包括原生 AI 交易代理可直接下单、覆盖股票、期权、期货、外汇、加密货币和预测市场等多类资产，并支持在 12 家券商上交易，同时提供按历史时点可见的 SEC 基本面数据以避免回测使用未来信息。<br>入选：backtest。来源：主题检索。</li>
+<li><a href="https://github.com/cinar/indicator">cinar/indicator</a> · Go · 1933 star · 持续跟踪<br>这是一个用 Go 编写的高性能技术分析指标与回测框架，提供 80 多个技术分析指标、策略以及回测框架，主要面向研究与教育用途。其亮点包括零依赖、基于 Go channel 的流式输入输出（并提供切片与通道互转的辅助函数）、指标与策略完全可配置且无预设值，以及利用 Go 泛型支持多种数值格式。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/goldspanlabs/optopsy">goldspanlabs/optopsy</a> · Python · 1535 star · 持续跟踪<br>Optopsy 是一个用 Python 编写的轻量级期权研究与回测库，面向需要系统检验期权策略的研究者。它通过完整模拟器按时间顺序回测交易，支持退出规则、手续费与滑点建模，并计算 Sharpe、CVaR 等风险指标。主要能力包括 40 个内置策略、按 delta 选择行权价、80 多个技术指标入场信号、自定义信号、组合模拟以及插件扩展。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/Crypto-toolbox/HFT-Orderbook">Crypto-toolbox/HFT-Orderbook</a> · C · 1394 star · 持续跟踪<br>这是一个按 WK Selph 所述设计、面向高频交易（HFT）的限价订单簿实现，同时提供 C、Python 和 Rust 三个版本：C 版基于 AVL 限价树、订单队列和哈希表提供 Book API，Python 版为纯 Python 的完整 LimitOrderBook，Rust 版为独立 crate，采用整数价格和 slab 存储。它主要解决订单簿的添加、改单、撤单与撮合问题，撮合按价格-时间优先，未成交部分按即时或取消处理而不挂单，适合需要参考或对比多语言订单簿实现的研究者。C 版支持 CMake 构建与 ASan/UBSan 选项，并说明其每笔操作不进行额外分配。<br>入选：order book。来源：主题检索。</li>
+<li><a href="https://github.com/facioquo/stock-indicators-dotnet">facioquo/stock-indicators-dotnet</a> · C# · 1261 star · 持续跟踪<br>这是一个 C# NuGet 库，用于将股票、商品、外汇和加密货币的历史价格数据转换为移动平均线、相对强弱指数、随机振荡指标、抛物线 SAR 等技术指标，供技术分析、算法交易、机器学习和图表绘制等投资工具使用。其多数指标支持三种计算方式：面向完整历史数据集的批量 Series 处理、增量计算的 BufferList，以及基于可观察模式与状态管理、适用于实时数据流的 StreamHub。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/rootSunc/CNEquity">rootSunc/CNEquity</a> · Python · 1150 star · 持续跟踪<br>CNEquity 是开源的中国 A 股本地数据湖，整理沪深京股票行情、公司事件、财务与期货期权等数据，面向量化研究、量化交易与回测使用。它通过 DuckLake 湖目录将数据集原子发布为本地 Parquet，支持覆盖台账驱动的增量续跑，并内置复权、PIT 财报、保留退市股的历史股票池与行级溯源。数据湖还可通过 MCP 以只读方式接入 AI 客户端直接查询 A 股。<br>入选：backtesting、backtest。来源：主题检索。</li>
+<li><a href="https://github.com/freqtrade/frequi">freqtrade/frequi</a> · Vue · 1137 star · 持续跟踪<br>FreqUI 是 Freqtrade 的前端界面，基于 Vue.js 与 Nuxt UI 构建，为使用 Freqtrade 的研究者提供图形化操作入口。它需配合已配置并启用 API 的 Freqtrade 实例运行，2021.2 及更新版本已内置该界面，也可通过 Docker 以独立方式部署，但独立版仍需正确配置 CORS 才能连接机器人 API。项目提供开发环境的热重载、生产构建、代码检查及 Docker 构建等脚本，便于二次开发与定制。<br>入选：freqtrade。来源：主题检索。</li>
+<li><a href="https://github.com/merovinh/best-of-algorithmic-trading">merovinh/best-of-algorithmic-trading</a> · 未知语言 · 1055 star · 持续跟踪<br>这是一个面向算法交易研究者的开源资源排名清单，汇集了120个开源项目（涵盖库、框架、机器人、工具、书籍、社区与教育材料），按基于GitHub及包管理器指标自动计算的项目质量分排序，并分为8个类别，每周更新。清单还标注了项目活跃度、趋势、许可证风险与贡献者等信息，便于快速筛选和比较。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/joaquinbejar/OrderBook-rs">joaquinbejar/OrderBook-rs</a> · Rust · 568 star · 持续跟踪<br>OrderBook-rs 是用 Rust 编写的高性能、线程安全限价订单簿实现，提供面向低延迟交易系统的完整订单撮合引擎，重点服务需要并发访问与无锁数据结构的场景。其亮点包括基于原子操作与无锁结构降低竞争、各价格档位可被多线程独立并发修改，以及支持冰山单、只挂单、全成交或取消、立即成交或取消、有效期至指定日期、跟踪止损、挂钩、市价转限价和储备单等多种订单类型与部分成交撮合。材料还提到内置性能统计，但内存效率部分内容不完整。<br>入选：order book。来源：主题检索。</li>
+<li><a href="https://github.com/alexanderwanyoike/the0">alexanderwanyoike/the0</a> · TypeScript · 444 star · 持续跟踪<br>the0 是一个用 TypeScript 实现的开源算法交易引擎，定位为自托管运行时，用于把已在本地验证过的交易策略作为生产软件持续运行。它面向需要将策略从研究阶段推进到日常运行的研究者，解决重启后状态保持、定时调度、日志与指标观测等运维问题。其亮点包括：每个机器人运行在独立隔离容器中，支持 Python、TypeScript、Rust、C++、C#、Scala 和 Haskell；支持持续运行或按实例 cron 调度；提供跨运行与重启保留的键值状态、结构化日志和指标，以及可随机器人发布的 React 实时仪表盘。回测仍保留在本地研究环境，the0 负责策略就绪后的运行阶段。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/Synpath-ai/synpath">Synpath-ai/synpath</a> · Python · 231 star · 持续跟踪<br>Synpath 是一个面向预测市场的开源 Python API，旨在让研究者与开发者无需分别对接各家平台即可统一访问和交易。它通过单一 SDK 提供跨场所的统一市场数据、智能订单路由和高级订单类型，并支持进程内调用以及 REST、WebSocket 接入。其亮点包括覆盖 Kalshi、Polymarket 等多家场所，以及提供 Kalshi 逐笔级订单簿历史数据查询。<br>入选：order book。来源：主题检索。</li>
+<li><a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast">Karlheinzniebuhr/LiquidityMapperFast</a> · TypeScript · 171 star · 持续跟踪<br>LiquidityMapperFast 是一个免费、开源的浏览器端实时流动性热力图、订单簿与足迹工具，覆盖比特币及约 150 种币，聚合最多 11 个现货与永续市场（默认来自 7 家交易所）的订单簿于同一张图，无需注册。它面向需要跨交易所观察盘口与资金流的研究者，提供热力图、CVD、Tape、Footprint、未平仓量、资金费率、多空比与清算数据，并支持 VWAP、TPO、成交量分布、脚本自定义指标、高亮与声音提醒、布局保存及多语言主题。页面通过 Web Worker 直连交易所公共数据流，设置与脚本保存在本地，另有两个小型服务补充历史订单簿、资金流与 Hyperliquid 的 BTC 清算水平，并可选本地服务器记录最多一周历史到 SQLite。<br>入选：order book。来源：主题检索。</li>
+<li><a href="https://github.com/alkalescent/hyperdrive">alkalescent/hyperdrive</a> · Python · 161 star · 持续跟踪<br>hyperdrive 是一个用 Python 编写的算法交易库，由量化研究机构 Algotrade.io 使用，主要面向量化研究场景，侧重数据收集与量化研究而非单纯回测。它支持从 Polygon、Robinhood 和 BLS 聚合市场数据，结合 S3 存储历史数据，并借助 vectorbt 进行策略回测、用 AutoGluon 做机器学习预测，同时支持在 Binance、Alpaca 和 Kraken 上交易，并提供 GitHub Actions 工作流用于自动化数据更新。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/7skooooo/mql5-systems-mirror">7skooooo/mql5-systems-mirror</a> · HTML · 117 star · 持续跟踪<br>这是 7skooooo/mql5-systems-mirror，一个以 HTML 为主、面向 MetaTrader 5 的 MQL5 算法交易代码镜像仓库，同步自作者的 ForgeMQL5 工作区，用于备份和协作。它面向系统化交易者、量化分析师和策略开发者，汇集专家顾问、自定义指标、脚本和可复用包含文件，采用模块化组织，并支持趋势跟随、均值回归、突破检测和基于波动率的仓位管理等策略范式。<br>入选：algorithmic trading。来源：主题检索。</li>
+<li><a href="https://github.com/LeonardoBerti00/DeepMarket">LeonardoBerti00/DeepMarket</a> · Python · 117 star · 持续跟踪<br>DeepMarket 是一个基于 Python 的开源限价订单簿（LOB）模拟框架，使用深度学习生成市场模拟，也是论文 TRADES 的官方仓库。它面向需要高频市场数据预处理、模型训练与模拟评估的研究者，提供 PyTorch Lightning 训练环境、WANDB 超参数搜索、TRADES 与 CGAN 的实现及检查点，以及定性和定量评估手段。仓库还发布合成 LOB 数据集 TRADES-LOB，并基于 ABIDES 扩展以结合世界智能体与历史数据进行模拟。<br>入选：order book。来源：主题检索。</li>
+</ul>
+<h2>运行说明</h2>
+<ul>
+<li>全球日榜解析到 12 个仓库。</li>
+<li>全球周榜解析到 15 个仓库。</li>
+<li>影像与相机形态 检索到 40 个仓库，Search 剩余 28。</li>
+<li>视觉、世界模型与运控 检索到 100 个仓库，Search 剩余 23。</li>
+<li>3D 与电子设计 检索到 20 个仓库，Search 剩余 20。</li>
+<li>量化交易 检索到 40 个仓库，Search 剩余 18。</li>
+<li>周报窗口 2026-12-01 ~ 2026-12-07（GitHub Trending This week）。</li>
+<li>DeepSeek 摘要：新写 71 条，缓存命中 77 条（未启用 search/fetch）。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>

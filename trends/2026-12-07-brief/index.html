@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-07 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-07</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月7日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/kennyfs/insta360-3dgs-reconstruction">kennyfs/insta360-3dgs-reconstruction</a> · 20 star · 首次收录<br>该仓库提供一套基于 Insta360 ONE X2 全景视频（原始双鱼眼 .insv，不依赖 Insta360 SDK）的无人物 3D Gaussian Splatting 重建流程，用于生成可在浏览器中通过 three.js 与 Spark（SPZ）浏览的旧日本校舍漫游场景，目前包含丰乡小学旧校舍群与旧苅挂小学两个站点。其流程依次为帧选择、基于出厂标定生成每帧 10 视角的虚拟针孔相机组、人物掩码（YOLO11-seg 结合 CLIP 重打分与摄影者区域）、带相机组的 pycolmap/GLOMAP SfM、Colab 上的 gsplat MCMC 训练、漂浮物裁剪以及 SPZ 与查看器导出。仓库还提供方法、INSV 格式与镜头模型说明及站点进度记录，并通过隐私检查钩子避免提交机器相关与私有配置。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/Berkwe/Open-Vcam">Berkwe/Open-Vcam</a> · 2 star · 首次收录<br>Open-Vcam 是一个用 Kotlin 与 Jetpack Compose 从零实现的开源 Android 虚拟摄像头模块，面向 LSPosed / Vector 环境，可将本地图片或 MP4 作为摄像头画面提供给作用域内的兼容应用，适用于测试夹具、界面演示和受控二维码扫描测试。它提供 Studio 取景调整、MP4 播放控制、本地媒体库与播放列表、悬浮控制器，并覆盖 Camera2、CameraX 和旧版 Camera1 路径及部分 ImageAnalysis 客户端的 YUV 输出，兼容性因应用、设备和编解码器而异。</p>
+</li>
+<li>
+<p><strong>机械</strong>：<a href="https://github.com/SpaceMonkeyAlfa/PAL9000-Desktop-Robot">SpaceMonkeyAlfa/PAL9000-Desktop-Robot</a> · 24 star · 持续跟踪<br>PAL9000 是一个用 Python 驱动的 2 自由度桌面云台机器人项目，由 Pico W 控制云台，并借助旧安卓手机作为“大脑”完成本地处理。它面向想搭建低成本桌面机器人原型的研究者与爱好者，目标是实现人脸跟踪、用眼和颈部跟随人脸、实时显示表情、语音转写，以及把任务转发给各类 API 或 AI 服务。项目以开源代码和博客教程形式提供搭建说明，当前运行依赖安卓手机（Termux）、摄像头、Mac/MacBook、Pico W 和 2 自由度云台等多设备协作。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/spikelab-jhu/isaac-sim-event-camera-plugin">spikelab-jhu/isaac-sim-event-camera-plugin</a> · 103 star · 首次收录<br>EVIS 是面向 NVIDIA Isaac Sim 的事件相机仿真插件，用 Python 实现，为需要高频事件相机数据的研究者提供物理基础的事件流生成能力。它通过只渲染稀疏关键帧、再利用运动向量插值生成中间帧，在显著降低渲染开销的同时保持高帧率输入，并支持 HDR、多种传感器噪声模型、运动模糊、抗锯齿控制以及 PyTorch 数据加载器，便于下游任务训练。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/HappyFox001/CleanJepa">HappyFox001/CleanJepa</a> · 442 star · 首次收录<br>CleanJepa 是一个用纯 PyTorch 实现的简洁、可读、易修改的 JEPA 与潜在世界模型代码库，面向机器学习研究者，避免框架臃肿。它覆盖 LeWM、LpWM、I-JEPA、V-JEPA、DINO-WM 等方法，每个配方以单文件呈现完整训练循环，并提供可独立复用的编码器、预测器、正则化器、规划器与评估模块，张量形状有文档说明。其亮点包括仅依赖 torch、支持 SDPA flash attention、torch.compile、混合精度、融合 AdamW 与 torchrun 多 GPU，并附带可在单张 RTX 3060 上训练的 Grid9 世界模型分级评测。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis-Embodied-AI/genesis-world</a> · 30366 star · 持续跟踪<br>Genesis World 是一个面向通用机器人学与具身智能学习的 Python 仿真平台，为物理 AI 开发提供统一的仿真接口。它把刚体、FEM、MPM、粒子等多种物理求解器整合在同一场景与状态中，并接入 Nyx 渲染器、Luisa 与 Pyrender 三条渲染路径，以及 Quadrants 跨平台编译器。平台可从单台笔记本扩展到数据中心级 GPU，便于研究者阅读、扩展并嵌入研究代码。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/HKUDS/VideoAgent">HKUDS/VideoAgent</a> · 2214 star · 首次收录<br>VideoAgent 是面向视频理解、编辑与再创作的一体化智能体框架（EMNLP2026），以 Python 实现，供研究者与开发者用自然语言对话完成视频相关任务。它针对视频内容分析、片段剪辑组装和生成式再创作等需求，提供多模态智能体框架，支持意图分析、自主工具使用与规划，并能生成包含详细工作流的多模态产物及视频概览。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/mylxsw/aidea">mylxsw/aidea</a> · 6931 star · 首次收录<br>AIdea 是一个用 Flutter 构建、代码完全开源的应用，集成主流大语言模型与图像生成模型，面向希望统一使用多种模型能力的研究者与开发者。项目正从多模型聊天客户端演进为可自主拥有的个人 AI Agent，V3 开发目标包括自主规划任务并调用工具执行、跨会话保留个人记忆并允许用户查看记忆内容，以及协调 Claude、GPT、Gemini、Grok、DeepSeek、Qwen、Kimi、GLM、Doubao、MiniMax 等模型家族，并支持通过 OpenRouter 和自定义 OpenAI 兼容端点接入。V3 尚在 main 分支开发未发布，日常使用或自托管应选用 V2（v2.x）。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/Text-to-CadQuery/Text-to-CadQuery">Text-to-CadQuery/Text-to-CadQuery</a> · 128 star · 首次收录<br>Text-to-CadQuery 是 IEEE T-ASE 论文的官方仓库，研究用预训练语言模型从自然语言描述直接生成可执行的 CadQuery Python 程序，避免依赖任务专用的 CAD 解码器。仓库提供确定性的 cad_vec 到 CadQuery 转换与 B-rep 验证流程、Qwen2.5 全参数 SFT 训练脚本以及推理和评测工具，并配套 175,764 条可执行 CadQuery 脚本数据集与 0.5B 至 7B 的微调模型，面向文本到 CAD 生成方向的研究者使用。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/Mathieu2301/TickWire">Mathieu2301/TickWire</a> · 6016 star · 首次收录<br>TickWire 是一个面向 TypeScript 的开源市场数据工具包，通过官方交易所与经纪商 API 获取行情，主要服务于需要程序化行情、告警与回测的交易研究者和编写代码的 AI 代理。它提供实时价格、K 线与成交，本地缓存完整历史，内置 RSI、MACD、均线、布林带、ATR、VWAP 等指标，并支持计入手续费与滑点的回测。数据源覆盖加密、美股、股票与期货、外汇与黄金，也可接入自建数据源或经纪商并交叉校验，下单可在模拟或真实账户中按设定限额执行。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
