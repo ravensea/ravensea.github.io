@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-09 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-09</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月9日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/AdrianEddy/telemetry-parser">AdrianEddy/telemetry-parser</a> · 328 star · 持续跟踪<br>这是一个用 Rust 编写的遥测解析工具，用于从视频文件内嵌的实时元数据或其他来源（如 Betaflight blackbox）中提取遥测信息。它支持 GoPro、Sony、Insta360、DJI、Blackmagic RAW、RED RAW、ARRI、Betaflight blackbox、ArduPilot 日志及多种移动端传感器记录格式，并提供 Python 模块与在线演示。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/INNO-MAKER/U20CAM-50MP-AF">INNO-MAKER/U20CAM-50MP-AF</a> · 2 star · 首次收录<br>这是一款基于索尼 IMX766 传感器的 USB 2.0 UVC 摄像头模组，采用 32 × 32 mm 紧凑板型并支持自动对焦，面向机器视觉、AI、工业检测、OCR 与嵌入式视觉等应用。其最高分辨率为 8192 × 6144 @ 5 FPS，MJPG 下支持 3840 × 2160 @ 30 FPS，具备 HDR、81.5° 对角视场角，并可在 Windows、Linux、macOS 和 Android 上即插即用。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/neuromorphicsystems/neuromorphic-drivers">neuromorphicsystems/neuromorphic-drivers</a> · 46 star · 持续跟踪<br>Neuromorphic Drivers 是一个用 Rust 实现、同时提供 Python 和 Rust 接口的库，用于实时与 USB 和以太网事件相机交互，兼容 Linux、macOS 和 Windows 的主要架构，目标是支持尽可能多的商用设备。它本身不包含处理算法，而是作为采集层与其他库组合构建实时处理流水线，并自行实现相机的 USB 与以太网协议，不依赖 Metavision、libcaer 或 dv-processing，从而便于跨平台支持并提供轻量的预编译 Python wheel。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/Yuan-ManX/ai-game-devtools">Yuan-ManX/ai-game-devtools</a> · 1414 star · 首次收录<br>该仓库是面向 AI 驱动游戏开发的资源汇总中心，按 LLM、VLM、世界模型与 Agent、代码、图像、纹理、Shader、3D 模型、Avatar、动画、视频、音频、音乐、歌声、语音和分析等类别整理相关工具与项目。它主要供游戏开发者和研究者快速查找与比较可用于游戏制作的 AI 工具，项目列表还标注了论文、游戏引擎和类型等信息。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/starVLA/starVLA">starVLA/starVLA</a> · 4025 star · 持续跟踪<br>StarVLA 是一个面向通用机器人研究的开源视觉-语言-动作（VLA）模型开发代码库，采用类似乐高的模块化设计，将模型、数据、训练器、配置和评估等功能组件按自顶向下、高内聚低耦合的原则分离，支持即插即用、快速原型开发和独立调试。它旨在为研究者提供集成与探索前沿 VLA 技术的平台，并作为 StarVLA、StarVLA-α 和 VLAct 等团队工作的官方实现。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/openclaw/Peekaboo">openclaw/Peekaboo</a> · 5591 star · 持续跟踪<br>Peekaboo 是一个用 Swift 编写的 macOS 命令行工具与可选 MCP 服务器，也提供菜单栏应用，用于截取单个应用或整个系统的屏幕截图，并可通过本地或远程 AI 模型进行可选的视觉问答。它面向需要让 AI 代理“看见”屏幕并执行原生 UI 自动化的研究者与开发者，支持屏幕捕获、辅助功能检查与原生 UI 自动化，既可单独使用，也能让内置代理规划多步任务，或将同一套工具集暴露给 MCP 客户端。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/LynnReal-AI/LynnReal-Omni">LynnReal-AI/LynnReal-Omni</a> · 295 star · 首次收录<br>LynnReal-Omni 是一个基于 Python 的多模态视频生成框架，将文生视频、图生视频、人体与手部姿态引导生成、结构控制、全参考生成、风格迁移、视频编辑、退化视频修复和流式长视频生成整合到同一套体系中，并支持四步快速生成。该仓库面向研究者提供统一的多任务视频生成与编辑能力，README 还说明 ComfyUI 支持 Standard 四步与 Flash 三步生成，并针对显存受限场景提供 Standard Lite 与 Flash Lite 模型及配套工作流。材料同时注明该仓库处于早期 beta 阶段，可能存在缺陷、兼容性问题、未完成功能和生成质量不稳定的情况。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/Adam-CAD/CADAM">Adam-CAD/CADAM</a> · 5488 star · 持续跟踪<br>CADAM 是一个开源文本到 CAD 的 Web 应用，用 TypeScript 开发，面向需要在浏览器中快速生成三维 CAD 模型的研究者与开发者。它主要解决从自然语言和图像生成 CAD 模型的问题，并提供参数化滑块用于即时调整尺寸。关键技术能力包括基于 WebAssembly 在浏览器内运行、支持导出 .STL、.SCAD 和 .DXF 格式，以及集成 BOSL、BOSL2 和 MCAD 库。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/freqtrade/freqtrade">freqtrade/freqtrade</a> · 57694 star · 持续跟踪<br>Freqtrade 是一个用 Python 编写的免费开源加密货币交易机器人，面向需要自动化交易与策略研究的研究者，支持多家主流现货及期货交易所，并可通过 Telegram 或 WebUI 控制。它提供回测、绘图和资金管理工具，并支持通过机器学习进行策略优化，便于在实盘前进行策略验证与评估。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
