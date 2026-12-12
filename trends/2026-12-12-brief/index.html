@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-12 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-12</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月12日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/vulture-s/arkiv">vulture-s/arkiv</a> · 85 star · 持续跟踪<br>arkiv 是一个本地优先的媒体资产管理器，面向个人 DIT 和小型团队，用于解决消费级 DAM 无法读取索尼 XAVC 侧车文件、FX 系列及 Insta360/GoPro Max 等 360 素材元数据的问题。它通过 FFmpeg、ChromaDB 和本地 LLM 为素材生成转录、视觉标签、氛围、能量与剪辑位置等 AI 元数据，支持中、日、英多语言语义搜索，并提供 Resolve 插件、EDL/FCPXML 导出及 API/MCP 接口。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/openmv/openmv">openmv/openmv</a> · 2905 star · 持续跟踪<br>OpenMV 是开源机器视觉项目，提供可用 Python3 编程的摄像头模块，面向初学者和研究者降低机器视觉与嵌入式 AI 的开发门槛。其固件包含丰富的图像处理库，支持图像滤波、特征检测、颜色追踪、二维码与条形码解码、AprilTag 识别以及 GIF/MJPEG 录制与流传输，并支持 TensorFlow、ST Edge AI 及基于 ARM Ethos-U55 和 ST Neural-ART 的 NPU 加速。最新一代包括基于 STM32N6 的 OpenMV-N6 和基于 Alif Ensemble E3 的超低功耗 OpenMV-AE3，后者可在 0.25 W 功耗下以 30 FPS 运行 YOLO 模型。</p>
+</li>
+<li>
+<p><strong>机械</strong>：<a href="https://github.com/Gremsy/gSDK">Gremsy/gSDK</a> · 32 star · 首次收录<br>Gremsy/gSDK 是 Gremsy 云台配套的 C++ 软件开发工具包，供软件通过 MAVLink 与 UART 接口控制并与云台通信，面向需要在机载计算机等 Unix 系统上集成云台控制的研究者与开发者。仓库提供接口示例，覆盖连接初始化、参数读取与校验、固件与消息设置、云台配置，以及 OFF/ON、LOCK、FOLLOW、MAPPING 等控制模式下的角度与速率指令、返航、重启、固件升级和编码器—姿态—IMU 监控。构建依赖 CMake 3.5 及以上版本和 G++ 或 Clang 编译器。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/norishigefukushima/OpenCP">norishigefukushima/OpenCP</a> · 173 star · 首次收录<br>OpenCP 是一个用 C++ 实现的计算摄影库，面向计算摄影相关研究与开发。其代码通过 SIMD 内建指令和多线程进行并行化，以提升计算性能。材料未提供更多关于具体算法或功能模块的说明。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/JunhaoChan0803/ExAbs-JEPA">JunhaoChan0803/ExAbs-JEPA</a> · 445 star · 首次收录<br>ExAbs-JEPA 是一个用 Python 实现的分层世界模型研究仓库，核心是让低层控制器参与塑造层级所学习的抽象表示，以扩展规划视野。它通过可执行性模型（AM）从闭环执行中学习控制器在给定预算内完成路点的概率，并用 PETAL 将冻结的低层规划器蒸馏为紧凑的效果表示，从而支撑高层宏动作搜索与低层原始动作规划。仓库在 Two-room、Counter-flow 和 Cube 三个场景中，与单层规划及分层世界模型基线在相同交互预算下进行评测。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/Jaasssoooonnnnn/FirstLight_CR">Jaasssoooonnnnn/FirstLight_CR</a> · 472 star · 首次收录<br>FirstLight CR 是一个面向《皇室战争》AI 研究的离线训练与评估仓库，提供原生战斗模拟环境，支持无头与渲染执行、结构化观测以及卡牌部署和技能操作，并通过 Python 的 reset/step 接口使用。它主要解决离线训练与测试《皇室战争》智能体的问题，支持从回放数据做模仿学习，并用 PPO 自对弈强化学习训练智能体，同时提供交互式评估。关键技术能力包括回放重建与观测/动作序列构建、带匹配机制和对手池的 PPO 自对弈、常驻模拟与分布式采集，以及仓库内附带的预训练模型。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/jyrao/UniSoccer">jyrao/UniSoccer</a> · 237 star · 首次收录<br>UniSoccer 是 CVPR 2025 论文《Towards Universal Soccer Video Understanding》的官方 PyTorch 实现，面向足球视频理解研究。仓库提供 MatchVision 编码器的预训练方案（监督分类与对比解说检索）及解说生成等下游任务的训练代码，并配套发布 SoccerReplay-1988 数据集（需申请、限非商业使用）与模型检查点。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/Mondo-Robotics/DiT4DiT">Mondo-Robotics/DiT4DiT</a> · 483 star · 首次收录<br>DiT4DiT 是 Mondo Robotics 发布的官方代码仓库，提出一种视觉-动作模型（VAM）框架，将视频生成 Transformer 与基于流匹配的动作预测相结合，用于可泛化的机器人操作。它面向机器人操作研究，支持桌面操作与全身控制两类任务，并提供训练、评估和部署代码。其亮点是作为首个实现人形机器人实时全身控制的高效 VAM，并已发布真实 G1 遥操作、训练与部署代码。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/armpro24-blip/cad-cae-copilot">armpro24-blip/cad-cae-copilot</a> · 109 star · 持续跟踪<br>CAD/CAE Copilot 是一个面向 AI 智能体的 AI 原生 CAD/CAE/CAX 工作台，用 Python 实现，支持从工程规格文本生成可编辑、可验证的真实 CAD 模型并延伸到 CAE 流程。它主要解决 AI CAD 工具只停留在生成图片、无法产出可复现工程产物的问题，面向需要文本转 CAD/CAE 的研究者与工程用户。关键技术能力包括基于 build123d/OpenCASCADE 的真实几何、STEP/STL/GLB 导出、命名零件与可编辑参数、稳定拓扑指针、确定性评审，以及 MCP 服务器工具，并将全部产物保存在可复现的 <code>.aieng</code> 包中。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/bigmacman1129/crypto-ai-trading-bot">bigmacman1129/crypto-ai-trading-bot</a> · 204 star · 首次收录<br>这是一个用 Node.js 编写的自托管加密货币做市、流动性信号与套利机器人，面向加密交易公司、量化研究者、交易所及开发交易代理的开发者。它不依赖滞后的技术指标，而是分析订单簿中的缺口、挂单墙和流动性扫单，并扫描跨交易所与三角套利机会；7.1 版新增 Avellaneda–Stoikov 风格双边报价、套利扫描和订单簿信号引擎，支持 Binance、Bybit、Kraken、OKX 等交易所，可通过 ADAMANT、Telegram/CLI 和本地健康 API 控制。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
