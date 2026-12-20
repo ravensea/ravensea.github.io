@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-20 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-20</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月20日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/DeepCybo-PhysAI/360-JEPA">DeepCybo-PhysAI/360-JEPA</a> · 1078 star · 首次收录<br>360-JEPA 是一个用 Python 实现的 360° 全景表示学习项目，其核心主张是“Latent Prediction Is All You Need”，即通过潜在空间预测进行全景表征学习。仓库同时提供 360RepBench 基准，面向研究全景表示学习与评估的研究者使用。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/DroneEngage/droneengage_camera">DroneEngage/droneengage_camera</a> · 7 star · 首次收录<br>这是 DroneEngage 的 C++ 摄像头模块，使用原生 WebRTC 将多路摄像头视频流传输到 DroneEngage WebClient，面向需要把多摄像头画面接入该 Web 客户端的无人机相关开发与研究者。模块通过 Makefile.lib 独立编译，支持 x86 与 ARM（树莓派）目标，并链接 WebRTC 检出目录中的 libwebrtc.a 及工具链，当前基于 WebRTC/Chromium M137（branch-heads/7151）构建。</p>
+</li>
+<li>
+<p><strong>机械</strong>：<a href="https://github.com/Gremsy/gSDK">Gremsy/gSDK</a> · 32 star · 持续跟踪<br>Gremsy/gSDK 是 Gremsy 云台配套的 C++ 软件开发工具包，供软件通过 MAVLink 与 UART 接口控制并与云台通信，面向需要在机载计算机等 Unix 系统上集成云台控制的研究者与开发者。仓库提供接口示例，覆盖连接初始化、参数读取与校验、固件与消息设置、云台配置，以及 OFF/ON、LOCK、FOLLOW、MAPPING 等控制模式下的角度与速率指令、返航、重启、固件升级和编码器—姿态—IMU 监控。构建依赖 CMake 3.5 及以上版本和 G++ 或 Clang 编译器。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/SensorsINI/jaer">SensorsINI/jaer</a> · 210 star · 持续跟踪<br>jAER 是一个用 Java 开发的全功能跨平台（Linux、Windows、macOS）桌面应用，面向神经形态事件相机与硅耳蜗的研究与使用。它支持 inilabs、iniVation、Prophesee、NRV 等主要厂商的设备，旨在替代厂商专有软件，提供即插即用的使用体验。该应用积累了约 20 年事件传感器实践经验，并持续支持多相机长时间录制、安装包分发与缺陷修复。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/zju3dv/INTACT-JEPA">zju3dv/INTACT-JEPA</a> · 1397 star · 首次收录<br>INTACT-JEPA 是面向目标条件机器人控制的端到端 JEPA 世界模型代码库，核心思路是让世界模型直接学习并回答部署时会收到的控制查询，从而避免大范围动作搜索。它采用同构的“意图到动作”学习（Isomorphic Intent-to-Action Learning）来构建无搜索世界模型，并提供训练与评估流程，适合研究世界模型与目标条件控制的研究者参考复现。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/Genesis-Embodied-AI/genesis-world">Genesis-Embodied-AI/genesis-world</a> · 30482 star · 持续跟踪<br>Genesis World 是一个面向通用机器人学与具身智能学习的 Python 仿真平台，为物理 AI 开发提供统一的仿真接口。它把刚体、FEM、MPM、粒子等多种物理求解器整合在同一场景与状态中，并接入 Nyx 渲染器、Luisa 与 Pyrender 三条渲染路径，以及 Quadrants 跨平台编译器。平台可从单台笔记本扩展到数据中心级 GPU，便于研究者阅读、扩展并嵌入研究代码。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/bytedance/vidi">bytedance/vidi</a> · 663 star · 首次收录<br>这是字节跳动开源的 Vidi 系列大型多模态模型官方仓库，面向视频理解与编辑（VUE）场景，供研究者开展相关评测与模型微调。该系列从首版聚焦文本查询对应时间区间的时序检索（TR），演进到具备时空定位（STG）与基础开放式视频问答能力，第三版进一步将细粒度感知推进到轨迹片段与镜头级别并保持跨镜头 ID 一致性，同时支持文本、图像、视频、音频等通用输入。仓库提供 VUE-TR、VUE-STG、VUE-PLOT 等评测基准、模型推理与微调代码，以及 Vidi1.5-9B 权重和在线演示。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/ffroliva/gflow-cli">ffroliva/gflow-cli</a> · 2421 star · 首次收录<br>gflow-cli 是一个用 Python 编写的开源（MIT）Google Flow MCP 服务器与命令行工具，用于自动化 Google Flow 并生成 Veo 3.1、Omni 视频和 Nano Banana 图像，支持文生视频与图生视频。它面向希望在 Claude Code、Claude Desktop、Cursor、VS Code、Codex 或终端中直接调用视频与图像生成能力的研究者和开发者，费用计入使用者自己的 Google 账号 Flow 额度。项目可从 PyPI 安装，提供中文等多语言文档，并声明为独立项目、与 Google 无关联。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/daugf2527/maiyulao-cad">daugf2527/maiyulao-cad</a> · 613 star · 首次收录<br>Maiyulao CAD（卖鱼佬看图王）是一个用 Rust 编写的开源 CAD 工具，让 AI 无需安装 AutoCAD 即可打开、读取、编辑和测量 DWG/DXF 图纸。它面向需要处理 CAD 图纸的研究者与工程用户，支持文本生成 CAD、自动算量、假尺寸审查、AI 审图、图纸拆分和批量 DWG 转 PDF，并可通过 MCP 接入 Claude Code、Cursor、Codex 等 AI 工具。工具完全本地离线运行、图纸不上传，采用 MIT 许可，可跨 Windows、macOS、Linux 和 Android 使用。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/enzoampil/fastquant">enzoampil/fastquant</a> · 1766 star · 首次收录<br>fastquant 是一个以 Jupyter Notebook 为主要语言的 Python 量化投资工具库，旨在让研究者用少量代码完成交易策略回测与优化，降低金融定量分析的门槛。它提供历史股票数据获取（支持 Yahoo Finance 与菲律宾证券交易所 PSE 标的）和加密货币数据获取（来自 Binance），并支持以约 3 行代码回测和优化交易策略。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
