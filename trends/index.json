@@ -1,5 +1,19 @@
 [
   {
+    "day": "2026-12-15_2026-12-21",
+    "kind": "full",
+    "kind_label": "周报",
+    "title": "GitHub 趋势周报 2026-12-15 ~ 2026-12-21",
+    "url": "/trends/2026-12-15_2026-12-21/"
+  },
+  {
+    "day": "2026-12-21",
+    "kind": "brief",
+    "kind_label": "日报",
+    "title": "GitHub 趋势日报 2026-12-21",
+    "url": "/trends/2026-12-21-brief/"
+  },
+  {
     "day": "2026-12-20",
     "kind": "brief",
     "kind_label": "日报",
