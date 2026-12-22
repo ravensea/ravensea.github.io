@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-22 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-22</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月22日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/Daiki-Iijima/insta360-go-ultra-sdk">Daiki-Iijima/insta360-go-ultra-sdk</a> · 12 star · 首次收录<br>这是一个面向 Insta360 GO Ultra 的非官方 Python 工具包，通过 WiFi 连接相机（TCP 6666 端口上的 protobuf 协议）实现控制，无需官方 App。它主要解决在电脑或树莓派上直接操作相机与获取画面的问题，支持将 H.265 直播流管道输出到 ffplay、VLC 等 HEVC 播放器，并提供拍照、开始/停止录制、文件列表和原始数据包探测等功能。材料还说明该工具可配合树莓派 Zero 2W 作为中继使用，并包含对 GO 3S 的 H.264 预览流适配。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/amd/mini-isp">amd/mini-isp</a> · 162 star · 持续跟踪<br>Mini-ISP 是面向 AMD FPGA、完全用 Verilog RTL 在可编程逻辑中实现的小型开源图像信号处理器，用于把相机传感器 RAW 数据转换为可供显示、后续处理或存储的图像，为缺少硬化 ISP 的 FPGA 与 SoC 提供 ISP 方案。其设计目标是在占用尽量少 PL 资源的前提下实现高吞吐、低延迟，并保证输出结果正确、图像质量对多数应用可接受。</p>
+</li>
+<li>
+<p><strong>机械</strong>：<a href="https://github.com/CaptRauti/LunaBridge">CaptRauti/LunaBridge</a> · 21 star · 持续跟踪<br>LunaBridge 是一个用 C# 编写的独立 Windows 工具，把 Insta360 Luna Ultra 变成普通 Windows 摄像头：通过 Wi-Fi 同时输出虚拟摄像头（Media Foundation 与 DirectShow）和 NDI 源，无需采集卡、HDMI 或手机中转，适用于 Teams、Zoom、OBS、vMix 等现有软件。它还在 PC 端提供云台、变焦与镜头选择、曝光与白平衡、录制启停、深度追踪、六组预设（含本地 HTTP 端点供 Stream Deck/Companion 调用）以及从内存保存最近数秒回放等控制能力，录制文件仍保存在相机存储卡上且不中断实时画面。项目采用 Apache-2.0 许可，与 Insta360 无关联且未使用其 SDK。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/Augustus-G/neuvision-edu-skill">Augustus-G/neuvision-edu-skill</a> · 2 star · 首次收录<br>NEUVision Edu 是一个面向教育场景的计算摄影智能体技能（Python），可在 Codex 中以 <code>$neuvision-edu</code> 描述任务或直接运行脚本，用于把手机拍摄的试卷、书页和课堂录像整理成可打印重练卷、PDF 及课件与板书。它主要解决试卷去手写、书页展平与透视校正、文档增强、板书提取和智能错题整理等问题，扫描与模型推理均在本机完成，常用功能用 CPU 即可运行。材料同时提示去手写可能残留细小笔迹、书脊弯曲与手指遮挡区域无法还原，打印前需放大核对。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> · 567 star · 首次收录<br>Roll-JEPA 是一个用 Python 实现的机器人策略学习仓库，面向 LIBERO 基准中的 40 个任务（涵盖 Goal、Spatial、Object 和 Long 四个套件），训练单一策略。它通过将长预测时域拆分为较短转移、用共享预测器按专家动作分组推进视觉表征并仅将最终预测与未来观测编码比较，同时采用可训练视觉编码器、动作监督和 BPTT 来学习表征，推理时仅使用当前腕部相机图像、末端执行器位姿和任务 ID。材料报告其最佳检查点在 2,000 次评估试验中达到 96.70% 成功率，推理路径约 19.88M 参数，完整训练模型约 23.18M 参数，单张 RTX 5090 上训练约两小时。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/starVLA/starVLA">starVLA/starVLA</a> · 4047 star · 持续跟踪<br>StarVLA 是一个面向通用机器人研究的开源 Python 代码库，用于集成与探索视觉-语言-动作（VLA）模型的前沿技术。它按模型、数据、训练器、配置、评估等功能模块进行自上而下、高内聚低耦合的划分，支持即插即用式设计、快速原型开发和独立调试，适合机器人学习研究者开展 VLA 模型的开发与实验。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/openclaw/Peekaboo">openclaw/Peekaboo</a> · 5654 star · 持续跟踪<br>Peekaboo 是一个用 Swift 编写的 macOS 命令行工具与可选 MCP 服务器，也提供菜单栏应用，用于截取单个应用或整个系统的屏幕截图，并可通过本地或远程 AI 模型进行可选的视觉问答。它面向需要让 AI 代理“看见”屏幕并执行原生 UI 自动化的研究者与开发者，支持屏幕捕获、辅助功能检查与原生 UI 自动化，既可单独使用，也能让内置代理规划多步任务，或将同一套工具集暴露给 MCP 客户端。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/VideoGym/VideoGym">VideoGym/VideoGym</a> · 14 star · 首次收录<br>VideoGym 是论文《Can Video Generation Models Really Learn to Reason?》的官方框架，面向研究视频生成模型推理能力的研究者。它覆盖程序化任务合成、SFT 与 RLVR 后训练、全视频验证，以及七级泛化评测（域内、文本与视觉提示改写、外推、组合、跨任务、跨基准），用于系统检验模型能否真正学会推理而非记忆任务模式。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a> · 5720 star · 显著涨星<br>这是一个面向 AI 编码代理的 Agent Skills 仓库，通过 Scenario MCP 服务器让 Claude Code、Cursor、Codex、Copilot 等代理生成图像、视频、音频、纹理、天空盒、3D 资产及自定义训练模型，并支持在花费前选择合适模型、预估价格以及保持角色与品牌一致性。仓库还包含驱动本机已安装的 Blender、Maya、ZBrush、Unreal、Unity 等 DCC 软件与游戏引擎的专家技能团队，这些技能源自教程、会议演讲和官方文档，且各技能族目录的 README 记录了构建方式与验证程度。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/vnpy/vnpy">vnpy/vnpy</a> · 46825 star · 持续跟踪<br>VeighNa（vnpy）是基于 Python 的开源量化交易平台开发框架，面向私募基金、证券公司、期货公司等金融机构及相关领域的量化研究者与开发者，支持在其上进行策略和模块的二次开发。4.0 版本新增 vnpy.alpha 模块，提供多因子机器学习策略的一站式开发、投研与实盘交易能力，涵盖因子特征工程、模型训练（Lasso、LightGBM、MLP）、策略投研和投研流程管理，并内置 Alpha 158、Alpha 101 等因子集合。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
