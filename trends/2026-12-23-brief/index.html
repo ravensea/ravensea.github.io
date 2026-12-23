@@ -97,13 +97,46 @@
 <li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
 </ol>
 <h2>影像与相机形态</h2>
-<p>今日无命中。</p>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/AdrianEddy/telemetry-parser">AdrianEddy/telemetry-parser</a> · 330 star · 持续跟踪<br>这是一个用 Rust 编写的遥测解析工具，用于从视频文件内嵌的实时元数据或其他来源（如 Betaflight blackbox）中提取遥测信息。它支持 GoPro、Sony、Insta360、DJI、Blackmagic RAW、RED RAW、ARRI、Betaflight blackbox、ArduPilot 日志及多种移动端传感器记录格式，并提供 Python 模块与在线演示。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/ArduPilot/AP_CameraGimbal">ArduPilot/AP_CameraGimbal</a> · 8 star · 首次收录<br>AP_CameraGimbal 是面向相机与云台设备的 C++ 固件，提供 MAVLink Camera Protocol v2、MAVLink Gimbal Protocol v2 及厂商专用协议实现，并将相机硬件差异隔离在后端中，便于接入新硬件。它支持 SIYI MT11、A8-mini、ZR10、ZT30、SkyDroid C11、XFRobot Z1-Mini 以及 Raspberry Pi CM4 搭配 IMX477 与 CADDX 云台等硬件，并提供覆盖所有受支持相机的 SITL 仿真，包括云台控制、Web 界面与相机控制模拟，以及基于 ESRI 卫星数据叠加地形数据的合成实时视频。固件还具备机载 Web 服务器、XML 相机定义文件、RGB/热成像/变焦镜头、集成激光雷达、经纬高目标指向、CI 功能测试、ArduPilot SupportProxy 的 MAVLink 与视频代理以及机载日志等能力，仓库另含用于从录像生成 3D Gaussian splats 和地理参考热力图及静态浏览器查看器的工具。</p>
+</li>
+<li>
+<p><strong>机械</strong>：<a href="https://github.com/LYHrmer/gimbal-lqr-eso">LYHrmer/gimbal-lqr-eso</a> · 14 star · 持续跟踪<br>这是一个面向 STM32 的 RoboMaster 双轴云台控制库，支持 Yaw/Pitch 两轴以及 GM6020 电流模式和 DM4310 MIT 模式，手瞄与自瞄共用同一套 C11 控制内核。其控制结构为动力学前馈加离散 LQR 反馈、残余扰动 ESO 和可选抗饱和积分，内核不依赖 HAL/RTOS，并检查实际周期、数据年龄与异常数值，同时提供分电机辨识指南、数据模板和可复现仿真。Python 负责离线设计并在仿真中直接调用同一套 C 代码，公开内核已完成软件回归、合成仿真和 Cortex-M4F 编译检查，但尚无硬件 A/B 对照报告，三轴协调层与三轴耦合闭环仍待实现。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/neuromorphicsystems/neuromorphic-drivers">neuromorphicsystems/neuromorphic-drivers</a> · 46 star · 持续跟踪<br>Neuromorphic Drivers 是一个用 Rust 实现、同时提供 Python 和 Rust 接口的库，用于实时与 USB 和以太网事件相机交互，兼容 Linux、macOS 和 Windows 的主要架构，目标是支持尽可能多的商用设备。它本身不包含处理算法，而是作为采集层与其他库组合构建实时处理流水线，并自行实现相机的 USB 与以太网协议，不依赖 Metavision、libcaer 或 dv-processing，从而便于跨平台支持并提供轻量的预编译 Python wheel。</p>
+</li>
+</ul>
 <h2>视觉、世界模型与运控</h2>
-<p>今日无命中。</p>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/NVlabs/Sana">NVlabs/Sana</a> · 10059 star · 持续跟踪<br>NVlabs/Sana 是一个 Python 仓库，提供 SANA 与 Sol 系列高效生成模型，以及面向图像、视频、世界建模和机器人任务的全栈训练与推理引擎。它主要面向需要在这些模态上开展生成建模与训练推理的研究者，材料中列出的相关能力包括 SANA-1.5、SANA-Sprint、SANA-Video 2.0/2.5、SANA-WM、SANA-Streaming、SANA-Robot 和 Sol-RL 等方向。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/OpenBMB/DeepThinkVLA">OpenBMB/DeepThinkVLA</a> · 539 star · 首次收录<br>DeepThinkVLA 是一个面向视觉-语言-动作（VLA）模型的研究仓库，旨在通过显式推理增强 VLA 策略的推理能力。它从公开的 pi0-FAST 检查点出发，将策略重构为 2.9B 参数的混合解码器，在输出动作块之前先生成推理轨迹，并结合具身思维链（CoT）监督微调与结果驱动的强化学习进行训练。材料显示其在 LIBERO 基准上取得 97.0% 的平均成功率，并提供 LIBERO Plus 零样本评估说明与结果，同时发布了模型权重和具身 CoT 数据集。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/open-mmlab/mmaction2">open-mmlab/mmaction2</a> · 5223 star · 首次收录<br>mmaction2 是 OpenMMLab 推出的新一代视频理解工具箱与基准，使用 Python 实现。它面向视频理解方向的研究者，提供统一的代码框架与评测基准，便于开展模型训练、复现与对比实验。README 节选显示其配套有文档、安装指引、模型库（Model Zoo）与更新日志等资源，但材料未给出具体支持的模型或任务细节。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/invoke-ai/InvokeAI">invoke-ai/InvokeAI</a> · 29470 star · 持续跟踪<br>InvokeAI 是一个免费开源的创意引擎，可在自有硬件上运行，面向专业创作者、艺术家和爱好者生成图像与视频。它把图像和视频生成、分层画布合成以及基于最新开放模型的节点工作流整合在同一个工作台中，支持局部重绘、区域提示、控制层、PSD 导出和带声音的视频生成等能力。</p>
+</li>
+</ul>
 <h2>3D 与电子设计</h2>
-<p>今日无命中。</p>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/Adam-CAD/CADAM">Adam-CAD/CADAM</a> · 5534 star · 持续跟踪<br>CADAM 是一个开源文本到 CAD 的 Web 应用，用 TypeScript 开发，面向需要在浏览器中快速生成三维 CAD 模型的研究者与开发者。它主要解决从自然语言和图像生成 CAD 模型的问题，并提供参数化滑块用于即时调整尺寸。关键技术能力包括基于 WebAssembly 在浏览器内运行、支持导出 .STL、.SCAD 和 .DXF 格式，以及集成 BOSL、BOSL2 和 MCAD 库。</li>
+</ul>
 <h2>量化交易</h2>
-<p>今日无命中。</p>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/QuantConnect/Lean">QuantConnect/Lean</a> · 23138 star · 持续跟踪<br>QuantConnect/Lean 是一个用 C# 编写、支持 Python 与 C# 的事件驱动算法交易引擎，面向量化研究者与交易策略开发者。它提供开箱即用的另类数据与实盘交易支持，并采用模块化设计，各组件可插拔、可定制，且为主要插件点附带模型。</li>
+</ul>
         </div>
     </article>
 </div>
