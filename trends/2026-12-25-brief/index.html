@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-25 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-25</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月25日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/Insta360-Research-Team/AirSim360">Insta360-Research-Team/AirSim360</a> · 242 star · 首次收录<br>AirSim360 是 CVPR 2026 论文的官方实现，一个面向无人机视角的全景仿真平台，以 Python 编写。它主要服务于需要在无人机视角下开展全景仿真与相关研究的研究者，提供该论文对应的仿真环境与配套数据集。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/Vedrathod21/aperture-optical-ai">Vedrathod21/aperture-optical-ai</a> · 1 star · 首次收录<br>Aperture 是一个用 TypeScript 实现的计算成像与无透镜编码孔径光学编码器仿真平台，面向开发者、研究者和学生，探索如何把闲置智能手机摄像头传感器配合薄编码孔径掩模用作模拟光学预处理器，并接入轻量数字 AI 后端，且不依赖专用 GPU。平台提供 dense、convolutional_psf 和基于 2D Cooley-Tukey FFT 的 fresnel 角谱传播三种光学传播模式，支持 random_binary、random_gaussian、mura_optimized、fresnel_zone_plate 四类掩模及 1–3 层级联光学编码，并模拟 CMOS 读出噪声、散粒噪声、暗电流、量子效率、PRNU、曝光、模拟增益和可选 4–16 位 ADC 量化。它还支持可替换的 logistic_regression 与两层 ReLU MLP 后端，报告准确率、宏平均精确率/召回率/F1、混淆矩阵、参数量、单次推理 FLOPs、float32 权重内存及 CPU 延迟，并与 784→128→10 数字参考模型对比。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/vichitra-studio/vc_image_utils">vichitra-studio/vc_image_utils</a> · 1 star · 首次收录<br>vc_image_utils 是一个处于早期阶段的 C++20 图像处理库，面向无损 RAW 成像与计算摄影研究，配套一条以 HDR 为先的课程路线，目标是逐步实现图像对齐、去鬼影与合并。当前尚未链接任何第三方依赖，规划从课程 P4 阶段起通过项目内固定的清单（Conan 2 / vcpkg）管理依赖、避免系统级安装，并以薄接口封装以便替换，候选库包括 LibRaw、Eigen、Halide、FFTW 和 Catch2（均未最终确定）。项目采用 AGPL-3.0 许可，闭源或专有用途可另行获取商业许可。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/deeplethe/utopia">deeplethe/utopia</a> · 7162 star · 持续跟踪<br>Utopia 是 deeplethe 开源、以 Rust 构建的企业级世界模型（world model）项目，仓库自述为“全球首个开源企业世界模型”。材料未具体说明其解决的问题、目标用户及关键技术能力，仅能从 README 结构看到哲学、快速开始、特性与路线图等章节，以及 Apache 2.0 许可和 GHCR 容器镜像等工程配套信息。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/StanfordVL/BEHAVIOR-1K">StanfordVL/BEHAVIOR-1K</a> · 1839 star · 持续跟踪<br>BEHAVIOR-1K 是一个面向具身智能研究的综合仿真基准，用于在 1000 项日常家务活动中训练和评估智能体，任务涵盖清洁、烹饪与整理等，均选自真实人类时间使用调查和偏好研究。该仓库为单体式代码库，提供训练与评估所需的全部组件，并配有支持模块化安装的安装脚本，可按需只安装所需部分。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/facebookresearch/pytorchvideo">facebookresearch/pytorchvideo</a> · 3568 star · 持续跟踪<br>PyTorchVideo 是 Facebook Research 基于 PyTorch 开发的深度学习库，面向视频理解研究，提供可复用、模块化且高效的组件以加速相关研究。它涵盖视频模型、视频数据集和视频专用变换等组件，并附带可复现的模型库，包含多种预训练视频模型及其对应基准。材料还展示了基于该库的 X3D 模型在手机上约 8 倍于实时的运行表现，以及 SlowFast 模型用于视频动作检测的示例。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/VAST-AI-Research/TripoSG">VAST-AI-Research/TripoSG</a> · 2076 star · 首次收录<br>TripoSG 是一个基于大规模 rectified flow 变换器的高保真图像到 3D 生成基础模型，面向需要从图像生成三维形状的研究者与开发者。它通过结合 rectified flow 的线性轨迹建模与 Transformer 架构，并采用基于 SDF 的 VAE（融合 SDF 损失、表面法线引导与 eikonal 损失）及 200 万对精选 Image-SDF 数据训练，实现锐利几何细节、语义一致性和对照片、卡通、草图等多种输入风格的泛化。仓库还提供 1.5B 参数模型、2048 latent token 的 VAE 以及面向草图加提示快速原型设计的 CFG 蒸馏 512 token 模型 TripoSG-scribble。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/afterlight-engineering/open-maker">afterlight-engineering/open-maker</a> · 11 star · 首次收录<br>Open Maker 是 Afterlight Engineering 开源的 TypeScript 项目，提供可在本地 Mac 或 Windows 电脑上运行的免费 AI 文本转 CAD 工具，面向希望用自然语言生成可 3D 打印三维模型的研究者与创客。用户描述所需物体后，可借助已有的 Claude Code、Codex、Cursor 或 OpenCode 生成三维设计，并修改、拆解、预览及导出打印。项目目前处于 Beta 阶段，定位为 Claude 3D Builds 的替代方案。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/OpenByteInc/QuantDinger">OpenByteInc/QuantDinger</a> · 14655 star · 持续跟踪<br>QuantDinger 是一个用 Python 编写的开源、可自托管的 Agentic 量化交易操作系统，面向希望在同一套可审计技术栈中完成 AI 研究、Python 策略开发、因子发现、回测与优化，并推进到模拟盘或实盘多资产执行的研究者与量化团队。其亮点在于把风险控制、监控、MCP 集成和多租户 SaaS 能力整合进统一平台，覆盖从研究到上线的完整流程。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
