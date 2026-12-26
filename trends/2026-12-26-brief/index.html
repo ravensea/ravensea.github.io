@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Ravensea">
+<title>GitHub 趋势日报 2026-12-26 | RAVENSEA HOME</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/script.js"></script>
+    <script src="/js/tocbot.min.js"></script>
+<meta name="generator" content="trends-tracking"></head>
+
+<body>
+    <script>
+        (() => {
+            const currentTheme = window.localStorage && window.localStorage.getItem('theme') || '';
+            const isDark = currentTheme === 'dark';
+            const pagebody = document.getElementsByTagName('body')[0]
+            if (isDark) {
+                pagebody.classList.add('dark-theme');
+            } else {
+                pagebody.classList.remove('dark-theme');
+            }
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">RAVENSEA HOME</a></div>
+            <div class="menu navbar-right">
+                    <a class="menu-item active" href="/trends">Trends</a>
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">RAVENSEA HOME</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">&#9776; Menu</div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                    <a class="menu-item active" href="/trends">Trends</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if(toggleMenu.classList.contains("active")){
+           toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        }else{
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+
+    <article class="post-wrap">
+        <header class="post-header">
+            <h1 class="post-title">GitHub 趋势日报 2026-12-26</h1>
+                <div class="post-meta">
+                        Author: <a itemprop="author" rel="author" href="/">Ravensea</a>
+                        <span class="post-time">
+                        Date: <a href="#">2026年12月26日</a>
+                        </span>
+                        <span class="post-category">
+                    Category:
+                                <a href="/trends/">Trends</a>
+                        </span>
+                </div>
+        </header>
+
+        <div class="post-content">
+<p>每个子方向只保留一项代表仓库，按下列优先级挑选：</p>
+<ol>
+<li>已出现在 GitHub 全球「今日」趋势榜的优先；</li>
+<li>其次看本跟踪器状态：首次收录 &gt; 显著涨星 &gt; 持续跟踪；</li>
+<li>同优先级再按 star 总数从高到低；</li>
+<li>同一 GitHub「This week」近 7 天内，更早日报已出现过的仓库不再入选；同日各子方向之间也不重复。</li>
+</ol>
+<h2>影像与相机形态</h2>
+<ul>
+<li>
+<p><strong>综合</strong>：<a href="https://github.com/vulture-s/arkiv">vulture-s/arkiv</a> · 87 star · 持续跟踪<br>arkiv 是一个本地优先的媒体资产管理工具，面向个人 DIT 和小型团队，用于解决素材量大、难以按内容检索的问题。它通过 FFmpeg、ChromaDB 和本地 LLM 为素材生成转写、视觉标签、氛围与剪辑位置等 AI 元数据，支持中、日、英多语言语义搜索，并能读取消费级 DAM 常忽略的索尼 XAVC/FX 系列 sidecar 与 Insta360 全景素材。其亮点包括对无对白 B-roll 的视觉分析、DaVinci Resolve 原生插件，以及 EDL/FCPXML 导出和 API/MCP 接口。</p>
+</li>
+<li>
+<p><strong>电子</strong>：<a href="https://github.com/veyeimaging/nvidia_jetson_veye_bsp">veyeimaging/nvidia_jetson_veye_bsp</a> · 54 star · 持续跟踪<br>该仓库是 VEYE 与 CS 系列摄像头模组面向 NVIDIA Jetson 平台的 BSP（板级支持包），使用 C 语言实现，覆盖 Jetson Nano、TX2、Xavier 与 Orin 等平台。它主要解决这些摄像头模组在 Jetson 平台上的驱动适配与集成问题，供需要在 Jetson 上接入 VEYE/CS 摄像头的开发者使用。</p>
+</li>
+<li>
+<p><strong>算法</strong>：<a href="https://github.com/AnshuDevX/CamMax">AnshuDevX/CamMax</a> · 1 star · 首次收录<br>CamMax 是一个用 C 语言开发的开源 Android 相机应用，面向希望获得更强移动摄影控制力的研究者与开发者，探索计算摄影、实时图像处理、高级视频录制和智能音频处理。项目强调本地处理而非依赖付费云端图像处理服务，提供自然与美颜模式、实时亮度/饱和度/辉光/变焦调节、曝光与对焦控制、RAW 与连拍、多帧处理及高光阴影管理，并包含 Smart HDR、夜景融合、天文摄影、星轨、光绘、超分辨率、全景等实验性计算摄影功能。视频方面具备独立录制管线、实时视觉调整、实验性运动稳定、慢动作与延时及录制恢复机制；音频方面以 C/C++ 实现基于 RNNoise 的降噪、内外麦克风支持与信号限幅，并探索本地人脸与手部检测。该项目处于活跃开发中的实验阶段，硬件兼容性、画质与录制可靠性可能因 Android 设备而异。</p>
+</li>
+</ul>
+<h2>视觉、世界模型与运控</h2>
+<ul>
+<li>
+<p><strong>世界模型</strong>：<a href="https://github.com/MassLab-SII/WorldAAKit">MassLab-SII/WorldAAKit</a> · 752 star · 首次收录<br>WorldAAKit 是 WorldAA 统一评测框架的开源 Python 工具包，面向世界模型研究者，覆盖视觉理解、视频生成、交互式世界响应与机器人闭环控制四类任务，并围绕 T1–T4 任务类别、C1–C8 能力维度及 VLM、Video、GWM、WAM、VLA 五种模型范式组织评测。它通过协议驱动的解耦适配器让模型与基准独立接入，在执行前校验兼容性、隔离运行环境并保留官方评测语义，同时支持逐样本断点续跑与哈希校验的可追溯证据记录。</p>
+</li>
+<li>
+<p><strong>视觉运控</strong>：<a href="https://github.com/lagadic/visp">lagadic/visp</a> · 966 star · 持续跟踪<br>ViSP 是一个用 C++ 实现的开源视觉伺服平台，面向从事视觉伺服研究与机器人视觉应用的研究者。它主要解决视觉伺服相关算法的开发与集成问题，并提供跨平台构建支持，覆盖 Ubuntu、macOS、iOS、Windows 以及 ROS2 多个发行版，同时包含 Valgrind、Sanitizer 和代码覆盖率等质量保障流程。</p>
+</li>
+</ul>
+<h3>视觉算法</h3>
+<ul>
+<li>
+<p><strong>理解</strong>：<a href="https://github.com/inclusionAI/Ming">inclusionAI/Ming</a> · 690 star · 首次收录<br>Ming 是构建在 Ling 大语言模型之上的多模态理解与生成项目，面向希望研究或使用开源全模态多模态大模型的研究者。其最新版本 Ming-flash-omni 2.0 采用 Ling-2.0 的混合专家（MoE）架构，总参数 100B、激活参数 6B，材料称其在开源 omni-MLLM 中达到新的 SOTA 基准。该版本重点强化视觉百科知识、沉浸式语音合成以及高动态图像生成与编辑，并支持对动植物、文化地标与器物年代、形制和工艺等进行专家级多模态认知分析。</p>
+</li>
+<li>
+<p><strong>生成</strong>：<a href="https://github.com/mylxsw/aidea">mylxsw/aidea</a> · 6927 star · 持续跟踪<br>AIdea 是一个用 Flutter 构建、代码完全开源的多模型 AI 应用，集成主流大语言模型与图像生成模型，面向希望统一使用多种模型的研究者和开发者。已发布的 V2 是跨模型提供商的聊天客户端，支持深度思考展示、网页搜索和提示词预设；正在 <code>main</code> 分支开发的 V3 定位为个人 AI Agent，计划提供多步任务规划、工作区隔离与敏感操作审批卡片、结构化产物（报告、图表、代码）以及工具、技能和 MCP 支持，并采用跨 macOS、Windows、iOS 和 iPadOS 的 Liquid Glass 设计语言。</p>
+</li>
+</ul>
+<h2>3D 与电子设计</h2>
+<ul>
+<li><strong>打印与建模</strong>：<a href="https://github.com/armpro24-blip/cad-cae-copilot">armpro24-blip/cad-cae-copilot</a> · 115 star · 持续跟踪<br>CAD/CAE Copilot 是一个面向 AI 智能体的 AI 原生 CAD/CAE/CAX 工作台，让用户用自然语言描述零件、载荷或修改需求，由 Claude Code、Codex、Cursor、Copilot 等 MCP 智能体完成建模与仿真。它基于 build123d/OpenCASCADE 生成真实几何并输出 STEP 文件，结合 CalculiX 求解器给出仿真结果，支持可编辑参数、稳定拓扑指针、确定性评审以及 MCP 服务器工具，且全部在本地计算机运行。</li>
+</ul>
+<h2>量化交易</h2>
+<ul>
+<li><strong>综合</strong>：<a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> · 11314 star · 持续跟踪<br>StockSharp（S#）是一个用 C# 编写的开源算法交易与量化交易平台，面向希望开发交易机器人的研究者与交易者，覆盖股票、期货、期权、外汇、加密货币和比特币等市场，支持手动交易以及常规或高频的自动交易。平台提供可视化策略设计器（Designer），可通过鼠标点击搭建策略，并内置 C# 编辑器、自定义指标创建、调试器以及多经纪商与多交易板连接，同时提供 Hydra 用于自动加载和存储市场数据。其连接器覆盖 Binance、MT4/MT5、FIX/FAST、InteractiveBrokers、Coinbase、Kraken、OKX 等众多交易所与数据源，连接器源码与完整列表另见 StockSharp Connectors 仓库。</li>
+</ul>
+        </div>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© Ravensea | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div>
+</body>
+
+</html>
